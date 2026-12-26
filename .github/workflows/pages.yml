@@ -10,11 +10,8 @@ permissions:
 concurrency:
   group: pages
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
@@ -23,5 +20,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+  # A separate job with a pause: publishing right after the upload sometimes does not find the package
+  # (github.com/actions/deploy-pages, issues 451 and 458).
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@v5
