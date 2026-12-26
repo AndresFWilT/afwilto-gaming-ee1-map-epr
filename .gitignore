@@ -1,0 +1,10 @@
+# only our own work belongs here: never game files or test captures
+*.exe
+*.dll
+*.ssa
+*.scn
+*.reg
+*.png
+*.zip
+*.bak
+__pycache__/

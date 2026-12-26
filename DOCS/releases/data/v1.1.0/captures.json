@@ -1,0 +1,136 @@
+{
+  "map_files": {
+    "map/Earth planet randomizer/Climate.rmv": "b5483e3cff2ee70392734bb8da0495496835e803de819f665295b4121c70bfe9",
+    "map/Earth planet randomizer/Land.rmv": "1c9e0ccbf47a05fa5b440e7ba3abbbeaffdc5032452758748208fa11ceaade9a",
+    "map/Earth planet randomizer/Resources.rmv": "05f60d54b33ba0efa57cbe28c1269dc91a1f6f8c34b719301decee4001e415c3",
+    "map/Earth planet randomizer.rmv": "23a73b8c2970150ca8b111589854ed4aa84e3c27dfccb056a05c2f7d934b6d2c"
+  },
+  "matches": {
+    "tiny-8p-1": {
+      "failed_starts": 0
+    },
+    "tiny-8p-2": {
+      "failed_starts": 0
+    },
+    "tiny-8p-3": {
+      "failed_starts": 0
+    },
+    "medium-8p-1": {
+      "failed_starts": 0
+    },
+    "medium-8p-2": {
+      "failed_starts": 0
+    },
+    "medium-8p-3": {
+      "failed_starts": 0
+    },
+    "gigantic-8p-1": {
+      "failed_starts": 0
+    },
+    "gigantic-8p-2": {
+      "failed_starts": 0
+    },
+    "gigantic-8p-3": {
+      "failed_starts": 0
+    },
+    "gigantic-2p-1": {
+      "failed_starts": 0
+    },
+    "gigantic-2p-2": {
+      "failed_starts": 0
+    },
+    "gigantic-2p-3": {
+      "failed_starts": 0
+    },
+    "gigantic-4p-1": {
+      "failed_starts": 0
+    },
+    "gigantic-4p-2": {
+      "failed_starts": 0
+    },
+    "gigantic-4p-3": {
+      "failed_starts": 0
+    },
+    "gigantic-5p-1": {
+      "failed_starts": 0
+    },
+    "gigantic-5p-2": {
+      "failed_starts": 0
+    },
+    "gigantic-5p-3": {
+      "failed_starts": 0
+    },
+    "medium-2p-1": {
+      "failed_starts": 0
+    },
+    "medium-2p-2": {
+      "failed_starts": 0
+    },
+    "medium-2p-3": {
+      "failed_starts": 0
+    },
+    "medium-4p-1": {
+      "failed_starts": 0
+    },
+    "medium-4p-2": {
+      "failed_starts": 0
+    },
+    "medium-4p-3": {
+      "failed_starts": 0
+    },
+    "small-8p-1": {
+      "failed_starts": 0
+    },
+    "large-8p-1": {
+      "failed_starts": 0
+    },
+    "huge-8p-1": {
+      "failed_starts": 0
+    }
+  },
+  "pictures": {
+    "matches/gigantic-2p-1.webp": "9b1c9139247cabe352fbb3a6cae9df6ba5e715c9b30d63313d37a53450dd981c",
+    "matches/gigantic-2p-2.webp": "ae907f698cb23ba664820d0e189d723cf35176929616d8e6f5aeec264b3d672d",
+    "matches/gigantic-2p-3.webp": "3a01e5755e7b7c5a5c776f95f371ec9a759fa30b7d549bc6a893fa21c8faf88f",
+    "matches/gigantic-4p-1.webp": "b8692d1e337856a39dbcb5df778c0c2db3bd953d48f89994a12e9ac16e39d32f",
+    "matches/gigantic-4p-2.webp": "bd0f3b31da3ea41cd70a4427bb69191c960dc4ff1f843b46ec282f2f1a09ebad",
+    "matches/gigantic-4p-3.webp": "6b964c9f6f051f612d0e9433e9ba1baebdf33cddbd185d7b990a3fa4f8f50039",
+    "matches/gigantic-5p-1.webp": "ede1ce10cbfe2b806bbc80a7fb1984a42ddeee7ff73d44b2da3437c6ac25d7e1",
+    "matches/gigantic-5p-2.webp": "dd56348d89725889ec1f27b09a99f66ec0ced59d80fd609711e1290c243285e1",
+    "matches/gigantic-5p-3.webp": "6253bee05896a6cd19f5dafcd0a5cb9632f6efe383b90b6c3125c2b92015efe3",
+    "matches/gigantic-8p-1.webp": "8840b81691821d9bd77c161fbe9483d309a771d2412caba58f59bb42dcf37676",
+    "matches/gigantic-8p-2.webp": "5bf6049f4645838f1a723f5467a5099e01e22e4e0333a4b09a485baf6719900e",
+    "matches/gigantic-8p-3.webp": "9c849e3968af1fe6a35803bc954519347441844bb387150debc49804feb0da62",
+    "matches/huge-8p-1.webp": "f7ac060507e7aa41306a14a5702efe8ed9d6d0040830dbbf8ebb74d67c9d077c",
+    "matches/large-8p-1.webp": "9ed89fedcce7a304234e81ae089a1dfa8d3d15f713fd2bf6060e9d42566b9c10",
+    "matches/medium-2p-1.webp": "d643bf433afd02ae105a50d80bc62d73ce674ad9c3db1adccc58758f6a315029",
+    "matches/medium-2p-2.webp": "82b9c72c58104782fac15c230bf35d6d454690dc3382824cddfbec35ac9bc569",
+    "matches/medium-2p-3.webp": "554538a36f22c49124c591c07ca2f071c0bff68f57676240ea1915458bd13ced",
+    "matches/medium-4p-1.webp": "c3317e8455db7fe44362c978e658ef46ba057f05cd690e131e78910589a02d8d",
+    "matches/medium-4p-2.webp": "4e61420a892535719e380caef6afa0d0cd20171fb2a9c0fbd96376cf12cb7a17",
+    "matches/medium-4p-3.webp": "21e5acec5c18bc5b815db8592507db75bca54c28b8033e0e4346f720cf587fa4",
+    "matches/medium-8p-1.webp": "4c960d56d087ec8d552c9c3a426f58c3e38fb01598e8ce4fce79334f30b56e00",
+    "matches/medium-8p-2.webp": "95a9faa8536d88630c7e4e76598d324168897da516810faabe8189b034ef1802",
+    "matches/medium-8p-3.webp": "2c9e3495c704cfb922f0594a00b5f807537df0a1fcb5c926399ba0c1aae2171d",
+    "matches/small-8p-1.webp": "b2b2e7e8776a4a219f42d6760c39beeb6be8064b858fcc325f629f0b387cf2d7",
+    "matches/tiny-8p-1.webp": "3fa102787b89d931ce02023f7301afb860c3f4ff05aac6ee6b746a463b224521",
+    "matches/tiny-8p-2.webp": "f69c919754627a49a74e530353cd0a60fc00b3cf073be0a404ff5826962dec0b",
+    "matches/tiny-8p-3.webp": "e8bd7107b6af64f5ba4245d33e551170aab9d93db5e46c217e4f9f43af66ce6c",
+    "game/gigantic-2p-1.webp": "8b5987226cf9d6c05544a4aded8c196e4451f6422ce99603688004d9cf10c699",
+    "game/gigantic-4p-1.webp": "24d9550a9b74eece1511287cda6e81d3ebde1d6d81d2c5ad6196617a7913dc97",
+    "game/gigantic-5p-1.webp": "1d68d41e8c4a5d1688bf210fa48e1e629e49eb5781a089a0349c9ccd70fbf00c",
+    "game/gigantic-8p-1.webp": "8d60722fd5d86afb75577cd6bbfc4ab8cc13c2e25b91e27732e39597a699971a",
+    "game/huge-8p-1.webp": "30610d8a66de75914a022f2274d60a06d2c3937b5ea9e184422bb1f9dee48482",
+    "game/large-8p-1.webp": "6e89adf6aaccb8e24c5e72b5e7c65fadf813f88a84e9e281494e2b67b8fa78dc",
+    "game/medium-2p-1.webp": "653f97ffebbe982f8efee3832cdf8c51fd812a132e8a8ca3dfe04bbb62892c15",
+    "game/medium-4p-1.webp": "6b639c40444a569fac7d4ec8366e12a080f5dbf9531bac1df0030e3ad5f189ef",
+    "game/medium-8p-1.webp": "4a723f6b40824ab9d39085c760a95e66118d9b8e6e2e0c56cf08e6985e2fa23f",
+    "game/small-8p-1.webp": "17c0516e63b3a599fdbcfb648666657c61576bceef0266c2af76e4c5924819b8",
+    "game/tiny-8p-1.webp": "783f67e9c7d6e1e6a358541a67f87401cc38e133cef0fe8a6a9d80d3ba70c8fe",
+    "before/trial-1-med8-lake.webp": "494f63c13382cb9ce23a04adc0250aeaae3f0053269ffae36506499ca7fbb722",
+    "before/trial-2-tiny8-no-islands.webp": "4ebde034959f17a0197e160cd271eaa9ad8c2dac53ad695ed6204c561dd518cc",
+    "before/trial-3-tiny8-no-forests.webp": "a6f25b3701913ad08088408cc6d9529cfa848c5e644b117bd87113c8e6130601",
+    "before/v1.0.0-med8.webp": "36c63f690153885f91387ed54c830adc2b7c0a9c024b9c1284d192f45cd5fa9f",
+    "before/v1.0.0-tiny8.webp": "d0d89e33863725a10eb0b72bab4379a461b4be4c7a5073141ad6cc7836d69849"
+  }
+}

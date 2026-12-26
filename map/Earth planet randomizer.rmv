@@ -1,0 +1,35 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer
+// Random map for Empire Earth: The Art of Conquest.
+// Definitions: see DOCS in the project repository.
+//
+// The game's own scripts are only called with #include, never copied.
+//////////////////////////////////////////////////////////////////////
+
+UseMapGenerator		"Default"
+
+// animals and trees use the game's temperate set
+#define		(kGrassMap, 1)
+
+#include "Common\Common Conditions"
+#include "Common\Tourney Common Initial Units"
+#include "Common\Common Forests"
+
+// base amounts of resources for each map size and number of players
+#if		IsTinyMap
+#include "Continental\Continental Tiny"
+#elif	IsSmallMap
+#include "Continental\Continental Small"
+#elif	IsMediumMap
+#include "Continental\Continental Medium"
+#elif	IsLargeMap
+#include "Continental\Continental Large"
+#elif	IsHugeMap
+#include "Continental\Continental Huge"
+#elif	IsGiganticMap
+#include "Continental\Continental Gigantic"
+#endif
+
+#include "Earth planet randomizer\Climate"
+#include "Earth planet randomizer\Land"
+#include "Earth planet randomizer\Resources"

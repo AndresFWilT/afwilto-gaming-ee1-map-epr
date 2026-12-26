@@ -1,0 +1,199 @@
+{
+  "model": "Claude Sonnet 5.6",
+  "summary": "This version replaces the ring of small continents and central lake with one shared continent. All 27 matches show one continent, a land centre and separate islands, although a few have a very small water spot near the middle.",
+  "matches": {
+    "tiny-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Only one forest patch. Islands have no gold, iron or stone."
+    },
+    "tiny-8p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Forests on one side. Islands have no gold, iron or stone."
+    },
+    "tiny-8p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Forests on one side. Islands have no gold, iron or stone."
+    },
+    "medium-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Tiny water spot near the centre. Some islands lack minerals."
+    },
+    "medium-8p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "medium-8p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-8p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Small pond at the centre."
+    },
+    "gigantic-8p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-2p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Narrower middle, but clearly land."
+    },
+    "gigantic-2p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Narrower middle, but clearly land."
+    },
+    "gigantic-2p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-4p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Mostly snow, with little dry land."
+    },
+    "gigantic-4p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-4p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "gigantic-5p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Tiny water spot near the centre."
+    },
+    "gigantic-5p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Tiny water spot near the centre."
+    },
+    "gigantic-5p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "medium-2p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Almost no snow on the mainland. One island lacks minerals."
+    },
+    "medium-2p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Some islands have no gold, iron or stone."
+    },
+    "medium-2p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Some islands have no gold, iron or stone."
+    },
+    "medium-4p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "medium-4p-2": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Some islands have no gold, iron or stone."
+    },
+    "medium-4p-3": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Some islands have no gold, iron or stone."
+    },
+    "small-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Small pond at the centre. Some islands lack minerals."
+    },
+    "large-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": ""
+    },
+    "huge-8p-1": {
+      "one_continent": true,
+      "no_central_lake": true,
+      "has_islands": true,
+      "note": "Mostly snow, with smaller grass and dry areas."
+    }
+  },
+  "known_problems": [
+    {
+      "title": "Some islands have no minerals.",
+      "text": "In 10 of 27 matches at least one island has no visible gold, iron or stone. This includes all 3 Tiny matches."
+    },
+    {
+      "title": "Small water spots near the centre.",
+      "text": "5 matches have a very small pond or water spot at or near the centre. None is large enough to count as a lake."
+    },
+    {
+      "title": "Tiny forests are uneven.",
+      "text": "In all 3 Tiny matches the forests are few or mostly on one side of the map."
+    },
+    {
+      "title": "Climates are not balanced.",
+      "text": "2 matches are mostly snow and 1 match has almost no snow on the mainland."
+    },
+    {
+      "title": "Some continents narrow in the middle.",
+      "text": "2 matches, both Gigantic with 2 players, have a narrower middle that is still clearly land."
+    },
+    {
+      "title": "Planned features are not included.",
+      "text": "Trees that match their climate, richer islands and mountains are not part of this version."
+    }
+  ],
+  "rejected": {
+    "trial-1-med8-lake.webp": "Medium, 8 players: dropped because a lake still filled part of the centre.",
+    "trial-2-tiny8-no-islands.webp": "Tiny, 8 players: dropped because there are no clear separate islands.",
+    "trial-3-tiny8-no-forests.webp": "Tiny, 8 players: dropped because the map has no forests."
+  }
+}

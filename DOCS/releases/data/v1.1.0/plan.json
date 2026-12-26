@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {"id": "tiny-8p", "size": "Tiny", "players": 8, "matches": 3},
+    {"id": "medium-8p", "size": "Medium", "players": 8, "matches": 3},
+    {"id": "gigantic-8p", "size": "Gigantic", "players": 8, "matches": 3},
+    {"id": "gigantic-2p", "size": "Gigantic", "players": 2, "matches": 3},
+    {"id": "gigantic-4p", "size": "Gigantic", "players": 4, "matches": 3},
+    {"id": "gigantic-5p", "size": "Gigantic", "players": 5, "matches": 3},
+    {"id": "medium-2p", "size": "Medium", "players": 2, "matches": 3},
+    {"id": "medium-4p", "size": "Medium", "players": 4, "matches": 3},
+    {"id": "small-8p", "size": "Small", "players": 8, "matches": 1},
+    {"id": "large-8p", "size": "Large", "players": 8, "matches": 1},
+    {"id": "huge-8p", "size": "Huge", "players": 8, "matches": 1}
+  ],
+  "checks": {
+    "one_continent": "All players share one solid continent",
+    "no_central_lake": "The centre is land, not a lake",
+    "has_islands": "There are small islands around the continent"
+  },
+  "before": [
+    {"file": "v1.0.0-tiny8.webp", "label": "v1.0.0, Tiny, 8 players", "now": "tiny-8p-1"},
+    {"file": "v1.0.0-med8.webp", "label": "v1.0.0, Medium, 8 players", "now": "medium-8p-1"}
+  ],
+  "rejected": ["trial-1-med8-lake.webp", "trial-2-tiny8-no-islands.webp", "trial-3-tiny8-no-forests.webp"]
+}

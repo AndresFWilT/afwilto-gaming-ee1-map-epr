@@ -1,0 +1,81 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - climate
+// The game gives every tile a smooth noise value from 0 to 99, so bands
+// that are neighbours here are neighbours on the map:
+//   0-24 snow, 25-54 grassland, 55-100 dry land
+//////////////////////////////////////////////////////////////////////
+
+#define		(eprSnow,	700)
+#define		(eprSnowTufts,	701)
+#define		(eprSnowGrass,	702)
+#define		(eprGrassTufts,	703)
+#define		(eprGrass,	704)
+#define		(eprGrassTall,	705)
+#define		(eprGrassPatches,	706)
+#define		(eprSandMedium,	707)
+#define		(eprDry,	708)
+#define		(eprSandFine,	709)
+#define		(eprSandCracked,	710)
+
+// texture above water, on the shore and on the sea bed
+DeclareRandomMapTerrain	(eprSnow,	Snow)
+RandomMapTerrainRange	(eprSnow,	-2,	-1,	Ice)
+RandomMapTerrainRange	(eprSnow,	-8,	-3,	Underwater)
+RandomMapTerrainRange	(eprSnow,	-10,	-9,	Rock1)
+DeclareRandomMapTerrain	(eprSnowTufts,	Snow-Tufts)
+RandomMapTerrainRange	(eprSnowTufts,	-2,	-1,	Ice)
+RandomMapTerrainRange	(eprSnowTufts,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprSnowGrass,	Snow-GrassPatches)
+RandomMapTerrainRange	(eprSnowGrass,	-2,	-1,	Ice)
+RandomMapTerrainRange	(eprSnowGrass,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprGrassTufts,	Grass-Tufts)
+RandomMapTerrainRange	(eprGrassTufts,	-2,	-1,	Beach)
+RandomMapTerrainRange	(eprGrassTufts,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprGrass,	Grass)
+RandomMapTerrainRange	(eprGrass,	-2,	-1,	Beach)
+RandomMapTerrainRange	(eprGrass,	-8,	-3,	Underwater)
+RandomMapTerrainRange	(eprGrass,	-10,	-9,	Rock1)
+DeclareRandomMapTerrain	(eprGrassTall,	Grass-Tall)
+RandomMapTerrainRange	(eprGrassTall,	-2,	-1,	Beach)
+RandomMapTerrainRange	(eprGrassTall,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprGrassPatches,	Grass-Patches)
+RandomMapTerrainRange	(eprGrassPatches,	-2,	-1,	Beach)
+RandomMapTerrainRange	(eprGrassPatches,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprSandMedium,	Sand-Medium)
+RandomMapTerrainRange	(eprSandMedium,	-2,	-1,	Desert)
+RandomMapTerrainRange	(eprSandMedium,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprDry,	Desert)
+RandomMapTerrainRange	(eprDry,	-2,	-1,	Desert)
+RandomMapTerrainRange	(eprDry,	-10,	-3,	Rock1)
+DeclareRandomMapTerrain	(eprSandFine,	Sand-Fine)
+RandomMapTerrainRange	(eprSandFine,	-2,	-1,	Desert)
+RandomMapTerrainRange	(eprSandFine,	-8,	-3,	Underwater)
+RandomMapTerrainRange	(eprSandFine,	-10,	-9,	Rock1)
+DeclareRandomMapTerrain	(eprSandCracked,	Sand-Cracked)
+RandomMapTerrainRange	(eprSandCracked,	-2,	-1,	Desert)
+RandomMapTerrainRange	(eprSandCracked,	-10,	-3,	Rock1)
+
+TerrainRegion	(0,	7,	eprSnow)
+TerrainRegion	(8,	10,	eprSnowTufts)
+TerrainRegion	(11,	18,	eprSnow)
+TerrainRegion	(19,	24,	eprSnowGrass)
+TerrainRegion	(25,	30,	eprGrassTufts)
+TerrainRegion	(31,	36,	eprGrass)
+TerrainRegion	(37,	39,	eprGrassTall)
+TerrainRegion	(40,	47,	eprGrass)
+TerrainRegion	(48,	54,	eprGrassPatches)
+TerrainRegion	(55,	62,	eprSandMedium)
+TerrainRegion	(63,	72,	eprDry)
+TerrainRegion	(73,	84,	eprSandFine)
+TerrainRegion	(85,	91,	eprSandMedium)
+TerrainRegion	(92,	100,	eprSandCracked)
+
+// higher value = smaller and more mixed climate zones
+TerrainChaos				2.5
+CliffTexture				DefaultCliff
+
+ResourceTerrainTexture		(Tree,	Grass-Sparse)
+ResourceTerrainTexture		(Berry,	Grass-Sparse)
+ResourceTerrainTexture		(Stone,	Pebbles-Small)
+ResourceTerrainTexture		(Gold,	Pebbles-Small)
+ResourceTerrainTexture		(Iron,	Pebbles-Small)

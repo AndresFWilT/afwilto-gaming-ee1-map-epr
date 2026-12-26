@@ -1,0 +1,31 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - resources and forests
+// The k... amounts come from the game's Continental size files.
+//////////////////////////////////////////////////////////////////////
+
+MaxResourceElevation		kMaxResourceElevation
+ResourceToEdgeDistance		kResourceToEdgeDistance
+ResourceToWaterDistance		kResourceToWaterDistance
+
+ResourcePerPlayer			(Animal,	kAnimalPerPlayer)
+ResourcePerPlayer			(Berry,		kBerryPerPlayer)
+ResourcePerPlayer			(Fish,		kFishPerPlayer)
+ResourcePerPlayer			(Gold,		kGoldPerPlayer)
+ResourcePerPlayer			(Steel,		kSteelPerPlayer)
+ResourcePerPlayer			(Stone,		kStonePerPlayer)
+ResourcePerPlayer			(Tree,		kTreePerPlayer)
+
+ResourcePerNeutralLand		(Animal,	kAnimalPerNeutral)
+ResourcePerNeutralLand		(Berry,		kBerryPerNeutral)
+ResourcePerNeutralLand		(Fish,		kFishPerNeutral)
+ResourcePerNeutralLand		(Gold,		kGoldPerNeutral)
+ResourcePerNeutralLand		(Steel,		kSteelPerNeutral)
+ResourcePerNeutralLand		(Stone,		kStonePerNeutral)
+ResourcePerNeutralLand		(Tree,		kTreePerNeutral)
+
+ForestFreeRadius			kForestFreeRadius
+ForestsPerPlayer			kForestsPerPlayer
+ForestChaosLevel			kForestChaosLevel
+MaxClumpsPerForest			kMaxClumpsPerForest
+MaximumTreesPerClump		10000
+MaxTreeLoopCount			200

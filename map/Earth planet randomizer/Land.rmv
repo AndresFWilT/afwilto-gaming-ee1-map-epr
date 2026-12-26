@@ -1,0 +1,91 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - land
+// Spec 001: every player starts on one solid continent; the centre is
+// land. Players sit close to the centre and hold most of the land, so
+// their lands merge there. Neutral lands go near the edge: some join the
+// coast as capes, the rest stay apart as small islands.
+//////////////////////////////////////////////////////////////////////
+
+// Tiny maps have little room: fewer neutral lands, closer to the edge, and
+// a bigger share of trees so that forests still fit between 8 players.
+#if		IsTinyMap
+#define		(eprWaterBorder,	2)
+#define		(eprPlayerInnerRadius,	0.30)
+#define		(eprPlayerOuterRadius,	0.38)
+#define		(eprPlayerTreePercentage,	0.12)
+#define		(eprNeutralInnerRadius,	0.88)
+#define		(eprNumInnerNeutrals,	5)
+#define		(eprInnerNeutralPercentLand,	0.07)
+#define		(eprOuterNeutralPercentLand,	0.04)
+#else
+#define		(eprWaterBorder,	4)
+#define		(eprPlayerInnerRadius,	0.33)
+#define		(eprPlayerOuterRadius,	0.42)
+#define		(eprPlayerTreePercentage,	0.05)
+#define		(eprNeutralInnerRadius,	0.60)
+#define		(eprNumInnerNeutrals,	12)
+#define		(eprInnerNeutralPercentLand,	0.15)
+#define		(eprOuterNeutralPercentLand,	0.03)
+#endif
+
+MinIntElevation				kMinIntElevation
+MaxIntElevation				kMaxIntElevation
+InitialElevation			0
+FlatElevation				0
+ElevationScale				kElevationScale
+HeightMapChaos				kHeightMapChaos
+FilterHeightMap				false
+
+PercentLand					0.50
+LandElevationThreshold		0
+WaterBorder					eprWaterBorder
+RiverWidth					0
+CoastalToDeeperWaterPercentage	1.0
+GenerateShallows			false
+ShallowsElevation			-1
+ShallowsWidth				4
+MaxShallowConnectionsPerPlayer	1
+
+// players: a small ring around the centre
+TeamGrowth					false
+PlayerInnerRadius			eprPlayerInnerRadius
+PlayerOuterRadius			eprPlayerOuterRadius
+MaxAngleBetweenTeamMembers	75.0
+MinimumStartPositionToMapEdge	1
+OuterPushFromMapCenter		0
+InnerPushFromMapCenter		0
+PlayerPercentFlat			0.94
+PlayerTreePercentage		eprPlayerTreePercentage
+PlayerLandChaos				0.8
+PlayerLandClumps			1
+PlayerFlatChaos				0.8
+PlayerFlatClumps			2
+
+// neutral lands
+NeutralInnerRadius			eprNeutralInnerRadius
+NeutralOuterRadius			0.98
+
+NumInnerNeutrals			eprNumInnerNeutrals
+InnerNeutralPercentLand		eprInnerNeutralPercentLand
+InnerNeutralPercentFlat		0.5
+InnerNeutralTreePercentage	0.1
+InnerNeutralLandChaos		0.9
+InnerNeutralLandClumps		1
+InnerNeutralFlatChaos		0.8
+InnerNeutralFlatClumps		1
+
+NumOuterNeutrals			3
+OuterNeutralPercentLand		eprOuterNeutralPercentLand
+OuterNeutralPercentFlat		0.5
+OuterNeutralTreePercentage	0.1
+OuterNeutralLandChaos		0.8
+OuterNeutralLandClumps		1
+OuterNeutralFlatChaos		0.8
+OuterNeutralFlatClumps		1
+
+// limits for the generator's own loops
+ConvergentSampleSize		32
+ConvergentThreshold			1.0
+MaxIterationsClumpGrowth	200
+MaxLoopCount				300
+TestingLandDistribution		false

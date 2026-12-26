@@ -1,0 +1,3 @@
+* text=auto
+# the game expects Windows line endings
+*.rmv text eol=crlf
