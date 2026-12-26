@@ -62,3 +62,33 @@ A player can also start alone on an island, only if that island has the resource
 The report of v2.0.0 has 75 matches. In 17 the lands form a ring or go around a lake, 13 of them with 2 or 3 players,
 and in 27 there are few mountains inland. The owner approved the version on 2026-12-26 after playing it, before these numbers were
 counted. Players alone on an island had gold, iron, stone and trees in every match; food was not counted.
+
+## Change for v2.1.0: lakes instead of the ring with 2 or 3 players
+Status: Implemented (approved by the owner, 2026-12-26) | Target: v2.1.0
+
+Seen in 60 test matches of the v2.1.0 candidate: 7 rings, all in matches without rivers and with 2 or 3 players
+(7 of 22). None with rivers, none with 4 players or more. All 7 are combinations of High priority (spec 009).
+
+- Cause: with few players there is little land, split into many pieces that start far from the centre.
+- Change: in matches without rivers and with 2 or 3 players, more land in fewer pieces, closer together, as in the
+  matches with rivers.
+- Lakes: these matches can have lakes inside the continent. A lake is water closed in by one big land; it is not a
+  ring, where small round lands stand around open sea (owner, 2026-12-26).
+- The ring stays as a rarity: 5 % of these matches (owner, 2026-12-26).
+- With several continents there are three big lands at most: four stand in a circle and look like the ring.
+- On Large, Huge and Gigantic half of these matches have several continents, on Medium one in ten (15 % before), on Tiny
+  and Small none.
+- What stays: the table of the decision above (one continent, two or more on the bigger sizes), the matches with
+  rivers, and all matches with 4 players or more.
+- The net shape that some matches with rivers have: see "Open sea" in spec 005.
+
+Accepted by the owner on 2026-12-26:
+- Half of the matches with one continent use the recipe that leaves water in the middle. It does not always close: some
+  end as a bay, or with no water.
+
+Acceptance criteria:
+- [x] In matches with 2 or 3 players without rivers, on every size, a ring comes only from the 5 % that asks for it.
+- [x] Some of these matches have a lake inside the continent, and it does not take the room of a base.
+- [ ] Large, Huge and Gigantic still have matches with one continent and matches with two or more.
+- [x] The matches without rivers and with 4 players or more only change in the water around the edge of the map.
+- [ ] Every player still has room for the base, and the island to fight for still has resources.

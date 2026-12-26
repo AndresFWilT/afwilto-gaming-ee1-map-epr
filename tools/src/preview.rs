@@ -28,7 +28,7 @@ pub fn make(dir: &Path, out: &Path) -> Res<()> {
     if texts != names { return Err("texts.json and the pictures do not match".into()) }
     let mut o = String::from("<!doctype html><html lang=\"es\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>Earth planet randomizer - vista previa</title><style>\n");
     o += include_str!("preview.css");
-    o += &format!("</style>\n<h1>Earth planet randomizer 2.0</h1><p class=\"s\">Vista previa para validar: {} partidas. Conteos de la herramienta, textos de {}.</p><p>{}</p>\n", pics.len(), e(t.get("model").text()), e(t.get("summary").text()));
+    o += &format!("</style>\n<h1>Earth planet randomizer</h1><p class=\"s\">Vista previa para validar: {} partidas. Conteos de la herramienta, textos de {}.</p><p>{}</p>\n", pics.len(), e(t.get("model").text()), e(t.get("summary").text()));
     let problems = t.get("problems").list();
     if !problems.is_empty() { o += &format!("<h2>Por mejorar</h2><ul>{}</ul>\n", problems.iter().map(|x| format!("<li>{}</li>", e(x.text()))).collect::<String>()) }
     let mut size = usize::MAX;
@@ -39,7 +39,7 @@ pub fn make(dir: &Path, out: &Path) -> Res<()> {
             size = *s;
         }
         let img = picture(&dir.join(format!("{name}.png")), &["-lossless", "1"])?;
-        o += &format!("<figure><img alt=\"\" src=\"{img}\"><figcaption><b>{players} jugadores</b><br><span class=\"s\">{}</span><br>{}</figcaption></figure>\n", e(counts.get(name).text()), e(t.get("matches").get(name).text()));
+        o += &format!("<figure><img alt=\"\" src=\"{img}\"><figcaption><b>{players} jugadores</b> <span class=\"s\">{name}</span><br><span class=\"s\">{}</span><br>{}</figcaption></figure>\n", e(counts.get(name).text()), e(t.get("matches").get(name).text()));
     }
     o += "</div>\n";
     let views: Vec<_> = files(dir, ".jpg").into_iter().filter(|p| p.file_name().is_some_and(|n| n.to_string_lossy().starts_with("flight-"))).collect();

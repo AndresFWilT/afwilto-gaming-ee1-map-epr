@@ -7,6 +7,111 @@
 #define		(eprHeight,	7)	// highest mountain
 #define		(eprTries,	300)	// how often the game looks for a free spot; too many and it hangs on "Creating World"
 
+// chance of rivers, in percent (spec 005). A river runs where two lands meet. With few
+// players the lands are close together; with many, less in a circle and with wider crossings,
+// so that they stay one continent and not a flower.
+#if			PERCENT(50)
+#define		(eprRiver,	1)	// width
+#if			GreaterThan4Players
+#define		(eprCross,	true)	// a player cut off on a small land could miss a resource
+#elif		PERCENT(10)
+#define		(eprCross,	false)	// very rarely the rivers cut the way completely
+#else
+#define		(eprCross,	true)
+#endif
+#if			GreaterThan4Players
+#define		(eprCrossWidth,	5)
+#define		(eprCrossings,	1)	// most crossings per player
+#define		(eprExtra,	2)	// extra pieces of land, each with its own climate
+#define		(eprExtraLand,	0.2)	// part of the land they take
+#define		(eprRingIn,	0.15)	// closest and farthest a player starts from the centre
+#define		(eprRingOut,	0.38)
+#else
+#define		(eprCrossWidth,	5)
+#define		(eprCrossings,	1)
+#define		(eprExtra,	1)
+#define		(eprExtraLand,	0.12)
+#define		(eprRingIn,	0.2)
+#define		(eprRingOut,	0.32)
+#define		(eprIslandIn,	0.86)
+#define		(eprIslandOut,	0.9)
+#define		(eprChaos,	0.2)
+#define		(eprExtraChaos,	0.2)
+#endif
+#if			Is2Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.420)
+#define		(eprIslandLand,	0.086)
+#elif		Is3Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.420)
+#define		(eprIslandLand,	0.086)
+#elif		Is4Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.420)
+#define		(eprIslandLand,	0.171)
+#elif		Is5Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.460)
+#define		(eprIslandLand,	0.157)
+#elif		Is6Players
+#define		(eprIslands,	3)
+#define		(eprLand,	0.460)
+#define		(eprIslandLand,	0.235)
+#elif		Is7Players
+#define		(eprIslands,	4)
+#define		(eprLand,	0.460)
+#define		(eprIslandLand,	0.313)
+#else
+#define		(eprIslands,	5)
+#define		(eprLand,	0.460)
+#define		(eprIslandLand,	0.392)
+#endif
+
+// without rivers
+#else
+#define		(eprRiver,	0)
+#define		(eprCross,	false)
+#define		(eprCrossWidth,	4)
+#define		(eprCrossings,	1)
+
+// 2 or 3 players: more land in few pieces, close together (spec 010)
+#if			LessThan4Players
+#define		(eprIslands,	1)
+#if			PERCENT(5)	// rarely, a ring of small lands around the sea
+#define		(eprExtra,	Between(3,4))	// extra pieces, each with its own climate
+#define		(eprExtraLand,	0.5)
+#define		(eprRingIn,	0.45)
+#define		(eprRingOut,	0.55)
+#define		(eprLand,	0.340)
+#define		(eprIslandLand,	0.106)
+#elif		PERCENT(50)	// one continent with a lake
+#if			Is2Players
+#define		(eprExtra,	6)
+#define		(eprExtraLand,	.68)
+#define		(eprRingIn,	0.38)
+#define		(eprRingOut,	0.4)
+#define		(eprLand,	0.380)
+#define		(eprIslandLand,	0.095)
+#else
+#define		(eprExtra,	5)
+#define		(eprExtraLand,	.58)
+#define		(eprRingIn,	0.38)
+#define		(eprRingOut,	0.4)
+#define		(eprLand,	0.380)
+#define		(eprIslandLand,	0.095)
+#endif
+#else	// one continent
+#define		(eprExtra,	Between(1,2))
+#define		(eprExtraLand,	0.25)
+#define		(eprRingIn,	0.18)
+#define		(eprRingOut,	0.29)
+#define		(eprLand,	0.330)
+#define		(eprIslandLand,	0.109)
+#endif
+
+// 4 players or more
+#else
 // always one continent: there is no room for two
 #define		(eprExtra,	Between(1,3))	// extra pieces joined to the continent, each with its own climate
 #define		(eprExtraLand,	0.25)	// part of the land they take
@@ -45,9 +150,24 @@
 #define		(eprLand,	0.430)
 #define		(eprIslandLand,	0.419)
 #endif
+#endif
+#endif
 #define		(eprIslandFlat,	0.55)	// flat part; mines only fit on the rest
+#if			NOTDEFINED(eprIslandIn)
 #define		(eprIslandIn,	0.95)	// closest and farthest from the centre (1.0 is the edge)
 #define		(eprIslandOut,	1.0)
+#endif
+
+// how ragged the coasts are, for the players and for the extra pieces
+#if			NOTDEFINED(eprChaos)
+#define		(eprChaos,	Between(0.3,0.8))
+#define		(eprExtraChaos,	Between(0.5,0.9))
+#endif
+
+// water around the whole map, so that ships can always sail around the world (spec 005)
+#if			NOTDEFINED(eprBorder)
+#define		(eprBorder,	5)
+#endif
 
 // resources: how many the game TRIES to place on each island and extra piece.
 // Some find no room, so fewer appear. Gold goes first.

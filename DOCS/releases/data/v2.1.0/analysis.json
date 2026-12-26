@@ -1,0 +1,811 @@
+{
+  "model": "Claude Sonnet 5.6",
+  "summary": "The map makes mostly one big land of an irregular shape, sometimes several, often with small islands, and 73 of the 75 matches show three climates (the other 2 show no snow). In 28 matches there are rivers, which are narrow channels of sea water between parts of the land. Ships can sail around the land in 74 of the 75 matches, and every land with a player has gold, iron, stone and trees in all 75. The weaker points are uneven ore, long thin strips of land, mountains that stay mostly on the coasts and, mainly on tiny and small maps, the lack of a separate island.",
+  "matches": {
+    "tiny-2p-1": {
+      "no_ring": true,
+      "several_biomes": false,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One land with lobes on narrow necks. No snow ground is seen, and relief is mostly on the coasts and the top lobes."
+    },
+    "tiny-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick land with many mountains. Its thin top-left tip is not really a separate part to fight for."
+    },
+    "tiny-2p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One compact land with sea all around. There is no side land or island to fight for."
+    },
+    "tiny-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One compact land with sea all around. There is no side land or island to fight for."
+    },
+    "tiny-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One compact land with sea all around. There is no side land or island to fight for."
+    },
+    "tiny-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One land with a top lobe and a bottom lobe that have ore. Forests are very few."
+    },
+    "small-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick land around a central bay, with a narrow channel on one side. Every big part has a base and there are no islands."
+    },
+    "small-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Three separate lands split by narrow channels that meet in the middle."
+    },
+    "small-4p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One main land with two islands that have ore."
+    },
+    "small-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One land bent around a long channel. The bottom lobe has ore and no base."
+    },
+    "small-2p-2": {
+      "no_ring": true,
+      "several_biomes": false,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two big parts joined, with a lobe that has ore. No snow is seen and mountains are only on the coasts."
+    },
+    "small-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One round block of land with many mountains. There is no island or side land to fight for."
+    },
+    "small-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One big block of land. There is no island or side land to fight for."
+    },
+    "medium-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Several big parts joined, split by narrow channels with some closed water."
+    },
+    "medium-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many parts joined, split by narrow channels, with closed water inside."
+    },
+    "medium-6p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick land with two islands that have ore."
+    },
+    "medium-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": false,
+      "note": "A star of long arms that reach the map edges and cut the sea into separate parts. Ships cannot sail around; the tool gives 51 percent."
+    },
+    "medium-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many parts joined around channels in the middle."
+    },
+    "medium-7p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two long bands of parts with channels between them, joined by land."
+    },
+    "medium-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One main land with small islands that have ore. The centre is very crowded with forest and ore."
+    },
+    "medium-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One main land with several small islands that have ore. The centre is very crowded."
+    },
+    "medium-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One land with many lobes, narrow channels and bays."
+    },
+    "medium-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One land with big lobes split by bays. The top and right lobes have ore and no base."
+    },
+    "medium-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One big block of land with sea all around. There is no island or side land to fight for."
+    },
+    "medium-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Big parts split by narrow channels and joined by land. A small bottom-left lobe holds a lot of gold."
+    },
+    "medium-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Lands joined by long thin strips like a net. Mountains are almost only on the coasts."
+    },
+    "medium-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One main land and three islands with ore."
+    },
+    "medium-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Lands joined by long thin strips like a net, with large sea gaps between them."
+    },
+    "medium-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick land with a lake in the middle and two islands."
+    },
+    "medium-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick land with a lake in the middle and two islands."
+    },
+    "large-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One round continent with four small islands. It is crowded with forest and ore."
+    },
+    "large-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Branching lands with many rivers and long thin green links like a net."
+    },
+    "large-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "A broad group of lands split by rivers, with crossings."
+    },
+    "large-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One thick continent with snow, grass and dry land, and one small island rich in ore. Relief runs from the north coast into the middle."
+    },
+    "large-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Grass and dry land joined to a snow land, plus a small joined lobe with ore. A mountain band crosses the grass land."
+    },
+    "large-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Three round lands, one per climate, and a small island packed with ore. Relief sits almost only on the coasts."
+    },
+    "large-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Long thin straight strips of snow and grass join the pieces; it looks artificial. One corner piece is crowded with ore."
+    },
+    "large-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One mixed continent with two small islands and a small closed water inside. Much relief and forest in the middle."
+    },
+    "large-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One solid continent with a bay in the north. There is no loose or clearly separate small land to fight for."
+    },
+    "large-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Several lands split by narrow rivers and joined at some points."
+    },
+    "large-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many lands split by rivers with crossings, in mixed climates."
+    },
+    "large-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many medium pieces with rivers between them and some joins."
+    },
+    "large-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One long continent and separate islands around it, with no rivers. Relief is a wide diagonal band."
+    },
+    "large-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two big lands and several islands with ore."
+    },
+    "large-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One big continent and several round islands with ore."
+    },
+    "huge-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One large continent and several islands."
+    },
+    "huge-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two big lands and several islands with ore."
+    },
+    "huge-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many similar pieces split by straight-looking rivers in a flower-like pattern."
+    },
+    "huge-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two large halves split by narrow water, with a small joined land very rich in ore. Large parts of the big lands have no ore."
+    },
+    "huge-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Three round lands, one per climate, and a small island with much ore. Relief is mostly on the coasts and the dry land is largely empty."
+    },
+    "huge-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Mixed lands with rivers, long thin arms and closed water between crossings. A long bare dry strip runs along the north."
+    },
+    "huge-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Four round lands split by rivers with thin crossings, plus a small land rich in ore. There is closed water between them."
+    },
+    "huge-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One mixed continent with two small islands."
+    },
+    "huge-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Lands set in a cross shape, split by rivers and joined in the middle. Small lands at the north and south have ore."
+    },
+    "huge-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One curved continent with separate small islands."
+    },
+    "huge-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One solid continent with two small islands and a very small closed water."
+    },
+    "huge-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Two big lands, one smaller pair and open sea between them."
+    },
+    "huge-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "A big continent and several islands with ore."
+    },
+    "huge-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many lands joined by thin green links, with rivers and closed water pockets that ships cannot reach. The tool gives 92 percent open sea."
+    },
+    "huge-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "A grid of small blocks split by rivers, with closed water between crossings. The pattern looks regular."
+    },
+    "gigantic-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One round continent with islands all around and a tiny closed water."
+    },
+    "gigantic-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Many medium pieces split by rivers, with crossings."
+    },
+    "gigantic-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One continent on the east side and many round islands."
+    },
+    "gigantic-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One ring-shaped thick continent with a central lake and one small island. Relief surrounds the lake."
+    },
+    "gigantic-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Big round lands split by rivers and one small land with ore. Relief is mostly on the coasts and large areas have no ore."
+    },
+    "gigantic-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One big continent with a round snow part. There is no small land to fight for."
+    },
+    "gigantic-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Four round lands split by rivers with thin green crossings. Relief is mostly on the coasts and the dry land is largely empty."
+    },
+    "gigantic-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One mixed continent with two small islands."
+    },
+    "gigantic-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Large pieces split by rivers, with thin green crossings and two small end lands."
+    },
+    "gigantic-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One solid continent and one small snow island."
+    },
+    "gigantic-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One big continent and four islands, one per base or ore site."
+    },
+    "gigantic-6p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "Pieces stand in a circle around a central open water, linked by narrow crossings and split by channels. It reads as a ring."
+    },
+    "gigantic-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "A honeycomb of similar round pieces split by rivers, with crossings."
+    },
+    "gigantic-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One long continent and several round islands."
+    },
+    "gigantic-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "rivers_work": true,
+      "bases_open": true,
+      "open_sea": true,
+      "note": "One round continent with four small islands, very full of forest."
+    }
+  },
+  "flights": {
+    "small-4p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Snow firs, green trees and palms stand on their own ground, with horses and goats on land. Some coasts are long straight lines, and one view has a white patch on dry sand."
+    },
+    "medium-6p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Trees fit snow, grass and dry land, and narrow water channels show near the snow. Some water edges are straight with sharp corners, and no dry crossing is clear."
+    },
+    "medium-8p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Trees fit their climates, some close to a border, and one view shows a narrow winding river. Many views show only open sea, some coasts have sharp corners, and no dry crossing is clear."
+    }
+  },
+  "rejected": {},
+  "known_problems": [
+    {
+      "title": "The sea can be cut.",
+      "text": "In 1 of the 75 matches (a medium match with 7 players), long arms of land reach the map edges, so ships cannot sail around."
+    },
+    {
+      "title": "A rare start without ore.",
+      "text": "In a later test outside these 75 matches, with 7 players on a medium map, two players started on a small island without gold, iron or stone. This can happen rarely on medium maps with many players."
+    },
+    {
+      "title": "Long thin strips of land.",
+      "text": "6 of the 75 matches have long thin strips that join parts of the land like a net, and some look artificial. A second reviewer, who knew nothing about the map, counted 11."
+    },
+    {
+      "title": "Often no separate island on small maps.",
+      "text": "On tiny and small maps the island is usually part of the main land (7 of 13 matches), which is accepted for these sizes. 3 bigger matches, out of the 75, also have no separate island."
+    },
+    {
+      "title": "Mountains mostly on the coasts.",
+      "text": "In 7 of the 75 matches there are few or no mountains inland."
+    },
+    {
+      "title": "Uneven ore.",
+      "text": "In 4 of the 75 matches one small land is much richer in ore than the big lands. In 4 matches, 2 of them the same ones, wide areas of the big lands have no ore."
+    },
+    {
+      "title": "Straight coasts.",
+      "text": "Some coasts and river banks are straight lines with sharp corners. This was seen in 2 of the 3 matches that were viewed from close up."
+    },
+    {
+      "title": "Possible ring shape.",
+      "text": "In 1 of the 75 matches (a gigantic match with 6 players), the land stands in a circle around water in the middle."
+    }
+  ]
+}

@@ -1,10 +1,18 @@
 # Earth planet randomizer
 
 A random map for **Empire Earth: The Art of Conquest**. Every match creates different land surrounded
-by ocean: one continent or several, with mountains, a few islands to fight for and three climates: snow,
-grassland and dry land.
+by ocean, usually one big continent and sometimes several, with mountains, forests and three climates: snow, grassland
+and dry land. Players start with gold, iron, stone and wood nearby.
 
-**Version: 2.0.0**, released on 2026-12-26. See the [changelog](CHANGELOG.md) and the
+- **Rivers**, with a chance of one in two; they were clearly seen in 28 of 75 test matches. They are narrow channels that
+  come in from the sea and run between the lands. Ships can sail on them, and most have strips of dry land to cross on
+  foot. In a few matches there are none, and you need ships.
+- **Open sea** around the land, so a navy can sail around the world in almost every match.
+- **Islands to fight for**, with resources, on Medium and bigger maps. On Tiny and Small they are often part of the
+  continent.
+- **Lakes** in some matches.
+
+**Version: 2.1.0**, released on 2026-12-26. See the [changelog](CHANGELOG.md) and the
 [downloads](https://github.com/AndresFWilT/afwilto-gaming-ee1-map-epr/releases). Definitions and plans: see [DOCS](DOCS/README.md).
 
 Test results with pictures of every match: [reports website](https://andresfwilt.github.io/afwilto-gaming-ee1-map-epr/).

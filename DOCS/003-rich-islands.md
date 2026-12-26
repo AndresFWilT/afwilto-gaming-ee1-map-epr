@@ -19,6 +19,8 @@ Islands often have no resources, so there is no reason to explore them.
 
    The table applies to every map size. An island may end up joined to a continent by a strip of land; the owner is
    fine with that, and it still counts as one of the islands.
+   From v2.1.0 the island is optional on Tiny and Small maps: there it can become part of the continent (owner,
+   2026-12-26).
 2. Not every island needs resources, but there are never fewer with resources than the table says.
 3. They work as strategic points: exploring them and holding a base there should feel indispensable.
 
@@ -41,8 +43,12 @@ What decides how rich an island gets:
 
 ## Acceptance criteria
 - [ ] No match has more islands than the table. A player's own island does not count.
-- [ ] Every match has the islands with resources that the table asks for.
+- [ ] Every match on Medium or bigger maps has the islands with resources that the table asks for.
 
 ## Result in v2.0.0
 Counted by the tool in 75 matches: islands joined to the continent are the reason why most matches differ from the
 table. 73 of 75 have the islands with resources when the joined ones count too. The two others are in the report.
+
+## Result in v2.1.0
+The water around the edge of the map (spec 005) pushes the islands inwards. On Tiny and Small 7 of 13 test matches have
+no island that can be told apart; on the bigger sizes 3 of 62. The owner saw the pictures and accepted it.

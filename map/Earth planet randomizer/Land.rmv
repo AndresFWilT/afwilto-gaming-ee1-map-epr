@@ -3,6 +3,7 @@
 // Spec 001: no ring of mini continents around a lake.
 // Spec 003: small islands around the continents.
 // Spec 004: the part of the land that is not flat becomes mountains.
+// Spec 005: rivers between the lands, with crossings.
 // Spec 010: one continent or several, different every time.
 // Spec 011: the epr values come from the file of the map size, in Sizes.
 //////////////////////////////////////////////////////////////////////
@@ -18,13 +19,15 @@ FilterHeightMap				false
 
 PercentLand					eprLand
 LandElevationThreshold		0
-WaterBorder					0
-RiverWidth					0
+WaterBorder					eprBorder
+RiverWidth					eprRiver
 CoastalToDeeperWaterPercentage	1.0
-GenerateShallows			false
-ShallowsElevation			-1
-ShallowsWidth				4
-MaxShallowConnectionsPerPlayer	1
+
+// rivers (spec 005): the crossings are dry land, just above the water
+GenerateShallows			eprCross
+ShallowsElevation			1
+ShallowsWidth				eprCrossWidth
+MaxShallowConnectionsPerPlayer	eprCrossings
 
 // players. The flat ground comes in several parts, so there are mountains
 // inside a land too and not only on its border
@@ -37,7 +40,7 @@ OuterPushFromMapCenter		0
 InnerPushFromMapCenter		0
 PlayerPercentFlat			eprFlat
 PlayerTreePercentage		0.08
-PlayerLandChaos				Between(0.3,0.8)
+PlayerLandChaos				eprChaos
 PlayerLandClumps			1
 PlayerFlatChaos				0.8
 PlayerFlatClumps			4
@@ -63,7 +66,7 @@ NumOuterNeutrals			eprExtra
 OuterNeutralPercentLand		eprExtraLand
 OuterNeutralPercentFlat		Between(0.45,0.75)
 OuterNeutralTreePercentage	0.1
-OuterNeutralLandChaos		Between(0.5,0.9)
+OuterNeutralLandChaos		eprExtraChaos
 OuterNeutralLandClumps		1
 OuterNeutralFlatChaos		0.8
 OuterNeutralFlatClumps		2

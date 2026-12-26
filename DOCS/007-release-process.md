@@ -30,6 +30,8 @@ If the full report shows a problem that the small one did not, the release stops
 6. Commit, create the tag `vX.Y.Z` and push both to GitHub.
 
 ## Rules
+- Every analysis and report uses the final map with its real chances. Nothing is switched off or forced to look at one
+  case; what comes out is what is judged (owner, 2026-12-26).
 - Nothing is pushed, tagged or called released before phase 2 is approved.
 - The report is one single file in `DOCS/releases/`, with its images inside, so it opens in any browser.
 - The full report shows every test match of the final files, and states known problems.

@@ -18,7 +18,7 @@ A requirement that is not in an approved spec is not built. Ideas from the imple
 | [002](002-trees-by-climate.md) | Trees, resources and animals that match their climate | v2.0.0 | Implemented |
 | [003](003-rich-islands.md) | Islands worth fighting for | v2.0.0 | Implemented |
 | [004](004-mountains.md) | Mountains | v2.0.0 | Implemented |
-| [005](005-rivers.md) | Rivers | v2.1.0 | Approved |
+| [005](005-rivers.md) | Rivers | v2.1.0 | Implemented |
 | [006](006-repository.md) | Repository, versions and publishing | v1.1.0 | Implemented |
 | [007](007-release-process.md) | Release process | v1.1.0 | Implemented |
 | [008](008-report-tool.md) | Report tool | v1.1.0 | Implemented |
