@@ -6,6 +6,8 @@ by ocean, with small islands and several climates: snow, grassland and dry land.
 **Version: 1.1.0**, released on 2026-12-26. See the [changelog](CHANGELOG.md) and the
 [downloads](https://github.com/AndresFWilT/afwilto-gaming-ee1-map-epr/releases). Definitions and plans: see [DOCS](DOCS/README.md).
 
+Test results with pictures of every match: [reports website](https://andresfwilt.github.io/afwilto-gaming-ee1-map-epr/).
+
 ## Requirements
 - Empire Earth with the **The Art of Conquest** expansion (tested with the GOG Gold edition).
 - The original random maps must be in place: this map calls them by name and does not include them.
