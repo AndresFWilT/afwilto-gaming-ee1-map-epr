@@ -1,5 +1,5 @@
 # 004 - Mountains
-Status: Draft | Type: feature | Target: v2.0.0
+Status: Implemented | Type: feature | Target: v2.0.0
 
 ## Problem
 There are almost no mountains. The map is very flat.
@@ -12,5 +12,8 @@ There are almost no mountains. The map is very flat.
 - A mix of everything: large ranges, plus separate mountains both small and large.
 
 ## Acceptance criteria
-- [ ] Mountains are visible in every generated map.
-- [ ] Every player still has flat ground to build a base and a land route out of it.
+- [x] Mountains are visible in every generated map.
+- [x] Every player still has flat ground to build a base and a land route out of it.
+
+## Result in v2.0.0
+All 75 matches have mountains. In 27 of them they are mostly on the coasts (see spec 010).

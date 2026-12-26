@@ -1,3 +1,9 @@
 * text=auto
 # the game expects Windows line endings
 *.rmv text eol=crlf
+# the ZIPs that GitHub makes are for players: only the map, the README and the changelog
+/tools export-ignore
+/DOCS export-ignore
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

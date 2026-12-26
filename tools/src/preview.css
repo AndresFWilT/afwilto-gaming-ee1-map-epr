@@ -1,0 +1,5 @@
+body{margin:0 auto;max-width:1180px;padding:24px;background:#10161d;color:#e4e9ee;font:16px/1.5 system-ui,sans-serif}
+h1,h2{line-height:1.2}h2{margin-top:36px}h2::first-letter{text-transform:uppercase}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}.big{grid-template-columns:repeat(auto-fill,minmax(480px,1fr))}
+figure{margin:0;background:#1a232d;border-radius:8px;overflow:hidden}img{width:100%;display:block}figcaption{padding:10px 12px;font-size:14px}
+b{color:#fff}.s{color:#9fb0c0}

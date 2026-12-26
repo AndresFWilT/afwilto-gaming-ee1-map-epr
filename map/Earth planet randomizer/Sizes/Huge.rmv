@@ -1,0 +1,118 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - values for Huge maps (spec 011)
+//////////////////////////////////////////////////////////////////////
+
+// land
+#define		(eprFlat,	0.64)	// flat part of each player's land; the rest is mountains
+#define		(eprHeight,	14)	// highest mountain
+#define		(eprTries,	500)	// how often the game looks for a free spot
+
+// chance of several continents, in percent
+#if			PERCENT(50)
+#define		(eprSeveral,	1)
+#if			Is2Players
+#define		(eprExtra,	Between(2,3))	// with few players, many pieces would stay loose as islands
+#elif		Is3Players
+#define		(eprExtra,	Between(2,3))
+#else
+#define		(eprExtra,	Between(2,3))	// extra pieces joined to the continents, each with its own climate
+#endif
+#define		(eprExtraLand,	0.4)	// part of the land they take
+#define		(eprRingIn,	0.35)	// closest and farthest a player starts from the centre:
+#define		(eprRingOut,	0.6)	// far and even gives several continents
+#else
+#if			Is2Players
+#define		(eprExtra,	Between(2,4))	// with few players, many pieces would stay loose as islands
+#elif		Is3Players
+#define		(eprExtra,	Between(3,6))
+#else
+#define		(eprExtra,	Between(7,9))	// extra pieces joined to the continent, each with its own climate
+#endif
+#define		(eprExtraLand,	0.45)	// part of the land they take
+#define		(eprRingIn,	0.15)	// closest and farthest a player starts from the centre:
+#define		(eprRingOut,	0.46)	// close and uneven gives one continent
+#endif
+
+// islands: how many, about one for every two players so that they fight for them
+// (spec 003). eprLand is the part of the map that is land, eprIslandLand the part
+// of that land the islands take. More islands add land, so the continent keeps its size.
+#if			DEFINED(eprSeveral)
+#if			Is2Players	// more land, so that the extra pieces reach the continents
+#define		(eprIslands,	1)
+#define		(eprLand,	0.400)
+#define		(eprIslandLand,	0.069)
+#elif		Is3Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.340)
+#define		(eprIslandLand,	0.059)
+#elif		Is4Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.360)
+#define		(eprIslandLand,	0.111)
+#elif		Is5Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.360)
+#define		(eprIslandLand,	0.111)
+#elif		Is6Players
+#define		(eprIslands,	3)
+#define		(eprLand,	0.380)
+#define		(eprIslandLand,	0.158)
+#elif		Is7Players
+#define		(eprIslands,	4)
+#define		(eprLand,	0.400)
+#define		(eprIslandLand,	0.200)
+#else
+#define		(eprIslands,	5)
+#define		(eprLand,	0.420)
+#define		(eprIslandLand,	0.238)
+#endif
+#else
+#if			Is2Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.340)
+#define		(eprIslandLand,	0.059)
+#elif		Is3Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.340)
+#define		(eprIslandLand,	0.059)
+#elif		Is4Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.360)
+#define		(eprIslandLand,	0.111)
+#elif		Is5Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.360)
+#define		(eprIslandLand,	0.111)
+#elif		Is6Players
+#define		(eprIslands,	3)
+#define		(eprLand,	0.380)
+#define		(eprIslandLand,	0.158)
+#elif		Is7Players
+#define		(eprIslands,	4)
+#define		(eprLand,	0.400)
+#define		(eprIslandLand,	0.200)
+#else
+#define		(eprIslands,	5)
+#define		(eprLand,	0.420)
+#define		(eprIslandLand,	0.238)
+#endif
+#endif
+#define		(eprIslandFlat,	0.55)	// flat part; mines only fit on the rest
+#define		(eprIslandIn,	0.96)	// closest and farthest from the centre (1.0 is the edge)
+#define		(eprIslandOut,	1.0)
+
+// resources: how many the game TRIES to place on each island and extra piece.
+// Some find no room, so fewer appear. Gold goes first.
+#define		(eprGold,	12)
+#define		(eprIron,	16)
+#define		(eprStone,	6)
+#define		(eprBerry,	8)
+#define		(eprTree,	10)
+#define		(eprFish,	60)
+#define		(eprToWater,	1)	// mines stay this far from the water
+
+// around each Capitol
+#define		(eprHerdIn,	12)	// closest and farthest distance of the herds
+#define		(eprHerdOut,	14)
+#define		(eprSecondMine,	1)	// a second mine of gold and iron
+#define		(eprBaseMaterial,	1)	// more mines farther away, for one more base

@@ -1,0 +1,35 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - animals
+// The game cannot tie an animal to a climate, so only animals that the
+// game itself uses in every climate of this map are allowed:
+//
+//               snow   grassland   dry land
+//   goat         x         x          x      <- used
+//   horse        x         x          x      <- used
+//   deer         x         x
+//   giraffe                x          x
+//   elephant               x          x
+//   ostrich                x          x
+//
+// To add one: put it in AvailableAnimals, define its herd, and add the
+// herd to DefineRandomHerdSet.
+//////////////////////////////////////////////////////////////////////
+
+AvailableAnimals		(Res-Goat, Res-Horse)
+
+#define		(eprGoatHerd,	10)
+#define		(eprHorseHerd,	11)
+
+// herd, animal, how many, nearest and farthest distance from the Capitol
+DefineHerd	(eprGoatHerd,	Res-Goat,	4,	eprHerdIn,	eprHerdOut)
+DefineHerd	(eprHorseHerd,	Res-Horse,	4,	eprHerdIn,	eprHerdOut)
+
+DefineRandomHerdSet		(eprGoatHerd, eprHorseHerd)
+RandomHerdPerPlayer		1
+RandomHerdPerNeutral	2
+
+// food next to every Capitol
+PlaceWorldUnitInRing	(Res-Goat,	11,	12)
+PlaceWorldUnitInRing	(Res-Goat,	11,	12)
+PlaceWorldUnitInRing	(Res-Horse,	11,	12)
+PlaceWorldUnitInRing	(Res-Horse,	11,	12)

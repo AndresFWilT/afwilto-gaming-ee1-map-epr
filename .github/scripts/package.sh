@@ -10,4 +10,4 @@ grep -qE "^## \[${version//./\\.}\] - [0-9]{4}-[0-9]{2}-[0-9]{2}$" CHANGELOG.md 
   awk -v h="## [$version]" 'index($0,h)==1{on=1;next} /^## \[/{on=0} on' CHANGELOG.md | sed "s#](DOCS/#](https://github.com/$repo/blob/$tag/DOCS/#g"
 } > "$out/notes.md"
 cd map; rm -f "$out/earth-planet-randomizer-$tag.zip"
-python3 -m zipfile -c "$out/earth-planet-randomizer-$tag.zip" "Earth planet randomizer.rmv" "Earth planet randomizer"
+zip -qrX "$out/earth-planet-randomizer-$tag.zip" "Earth planet randomizer.rmv" "Earth planet randomizer"

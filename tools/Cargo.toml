@@ -1,0 +1,9 @@
+[package]
+name = "epr"
+version = "2.0.0"
+edition = "2024"
+description = "Test and report tool of the map Earth planet randomizer"
+
+[profile.release]
+lto = true
+strip = true

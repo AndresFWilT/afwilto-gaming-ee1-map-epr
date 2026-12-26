@@ -1,0 +1,657 @@
+{
+  "model": "Claude Sonnet 5.6",
+  "summary": "All 75 matches show snow, grassland and dry land, and every player has flat ground and either a way out by land or all resources on their own island. Many medium and large matches show one big land with smaller islands with resources around it, while many huge and gigantic matches with 2 or 3 players show round lands, mostly one climate each, set around open sea or a lake. The islands that are asked for are there in 73 of the 75 matches. Mountains stay mostly on the coasts or are scarce in 27 matches, and the lands form a ring or bend around a middle sea or lake in 17 matches.",
+  "matches": {
+    "tiny-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land and a small island in the lower left; the relief sits along the coast, not clearly inside."
+    },
+    "tiny-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One long main land with relief in its middle and a small island with ore on the left edge."
+    },
+    "tiny-2p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land and a snow island in the upper right; most relief is along the coast."
+    },
+    "tiny-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with a joined tip with ore in the lower right; no clear relief away from the coast."
+    },
+    "tiny-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with a ridge inside it and a small joined land with ore in the upper right."
+    },
+    "tiny-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": false,
+      "bases_open": true,
+      "note": "Only the lower island shows ore dots, the upper joined land shows none, and relief is mostly on the coast."
+    },
+    "small-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One round main land with relief inside and two islands with ore, at the top and bottom."
+    },
+    "small-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Two large lands around an open bay and two islands; relief is mostly along the coast."
+    },
+    "small-4p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with a dark ridge in the middle and islands at the top and bottom."
+    },
+    "small-2p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "The main land closes around a lake in its middle, and relief is mostly along the coast; one island on the left."
+    },
+    "small-2p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "The main land wraps around a long inlet that opens to the upper left, with relief mostly along the coast and one island on the left."
+    },
+    "small-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with a ridge across it, a bay on the right and an island at the top."
+    },
+    "small-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land of joined parts and an island in the lower right; relief is mostly at the edges."
+    },
+    "medium-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large round land with ridges inside and three islands with ore."
+    },
+    "medium-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with mountains in the middle and three islands with ore."
+    },
+    "medium-6p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with bays, relief inside and three islands with ore."
+    },
+    "medium-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with relief inside and four islands near the corners."
+    },
+    "medium-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with a central ridge and four islands with ore."
+    },
+    "medium-7p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with relief inside and four islands on the four sides."
+    },
+    "medium-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with relief inside and five islands around it."
+    },
+    "medium-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with relief inside and five islands around it."
+    },
+    "medium-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large thickly forested land with relief inside and five islands around it."
+    },
+    "medium-2p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Separate small lands stand in a ring around open water, and their relief is along the coasts."
+    },
+    "medium-2p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A winding main land with open bays, relief in its lower part and an island at the bottom."
+    },
+    "medium-3p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with a bay on the right, some relief inside and an island at the bottom."
+    },
+    "medium-3p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A slanted chain of joined lands with relief in the middle and a small joined land in the upper left."
+    },
+    "medium-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One main land with relief inside, a bay at the top and two islands with ore on the left and right."
+    },
+    "medium-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A wide main land with an upper part and two islands; relief is mostly along the coast."
+    },
+    "medium-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One wide land with dark mountains inside and two islands with ore."
+    },
+    "medium-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One wide land with a northern arm, relief inside and islands on the left and right."
+    },
+    "large-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One very large land with relief inside and five islands around it."
+    },
+    "large-8p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": false,
+      "bases_open": true,
+      "note": "Many separate lands stand around open water, and only three of them have no player."
+    },
+    "large-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One very large land with relief inside and five islands around it."
+    },
+    "large-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "An S-shaped land with mountains inside and a joined land with ore at the top."
+    },
+    "large-2p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "The main land closes around a lake in its middle; one island with ore on the left edge."
+    },
+    "large-3p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Several separate or thinly joined lands stand around an area of open water."
+    },
+    "large-3p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Seven small lands form a ring around the central sea, and their relief is on the rims."
+    },
+    "large-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Two long lands split by open sea, with relief inside and islands at the top and bottom."
+    },
+    "large-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large land with three colours of ground, two home islands below and two free islands at the left and right edges."
+    },
+    "large-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One large central land with inner mountains and free islands at the top left and bottom right."
+    },
+    "large-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A long bent land with a separate home island at the top and free land at both ends."
+    },
+    "large-6p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands sit loosely around a middle sea, which may read as a ring, and mountains show mostly along the coasts."
+    },
+    "large-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big round land with inner mountains and three free islands near the edges."
+    },
+    "large-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with inner mountains and four free islands around it."
+    },
+    "large-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with inner mountains and four free islands near the corners and edges."
+    },
+    "huge-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Two large lands and many small islands, and mountains show mostly along the coasts."
+    },
+    "huge-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Two large lands on top and a row of small islands below, and mountains show mostly along the coasts."
+    },
+    "huge-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big central land with inner mountains and five free islands around it."
+    },
+    "huge-2p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One joined group of lands with a small island joined at the bottom left, and mountains show mostly along the coasts."
+    },
+    "huge-2p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands form a ring around a middle sea and mountains show mostly along the coasts."
+    },
+    "huge-3p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands bend in a horseshoe around a middle sea that is open at the top, and mountains show mostly along the coasts."
+    },
+    "huge-3p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Separate and joined lands circle a middle sea, and mountains show mostly along the coasts."
+    },
+    "huge-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A winding chain of lands with free islands at the top and bottom, and mountains show mostly along the coasts."
+    },
+    "huge-4p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands bend around a middle sea that is open on one side, and mountains show mostly along the coasts."
+    },
+    "huge-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A large land cut by a sea inlet, with inner mountains and free islands at the left and right."
+    },
+    "huge-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big central land with inner mountains and free islands at the top and bottom."
+    },
+    "huge-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big central land with inner mountains and three free islands near the edges."
+    },
+    "huge-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big round land with inner mountains and three free islands around it."
+    },
+    "huge-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with a mostly flat middle, mountains mainly on its left side and several islands around it."
+    },
+    "huge-7p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Small islands and a long bottom land circle an area of sea at the upper left."
+    },
+    "gigantic-8p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Many separate lands of different colours, and mountains show mostly along the coasts."
+    },
+    "gigantic-8p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A large joined land with inner mountains and free islands at the top, right and bottom."
+    },
+    "gigantic-8p-3": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A large central land with inner mountains and many islands around it."
+    },
+    "gigantic-2p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands bend in a horseshoe around a middle sea, with very few mountains, only along some shores."
+    },
+    "gigantic-2p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One joined land with inner mountains around what looks like a closed lake, plus one free island below."
+    },
+    "gigantic-3p-1": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Lands circle a middle sea that is open at the top, and mountains show mostly along the coasts."
+    },
+    "gigantic-3p-2": {
+      "no_ring": false,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Seven separate islands form a clear ring around the sea, and mountains show mostly along the coasts."
+    },
+    "gigantic-4p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with inner mountains and free islands at the left and right."
+    },
+    "gigantic-4p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "A large top land with inner mountains and three separate lands spread below it."
+    },
+    "gigantic-5p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with inner mountains and free islands at the left and right."
+    },
+    "gigantic-5p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with inner mountains and free islands at the top and bottom."
+    },
+    "gigantic-6p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "Two groups of lands with free islands near the edges, and mountains show mostly along the coasts."
+    },
+    "gigantic-6p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": true,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big round land with inner mountains and three free islands around it."
+    },
+    "gigantic-7p-1": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big round land with mostly flat middle and four free islands, and mountains show mostly along the coasts."
+    },
+    "gigantic-7p-2": {
+      "no_ring": true,
+      "several_biomes": true,
+      "inland_mountains": false,
+      "islands_to_fight": true,
+      "bases_open": true,
+      "note": "One big land with mostly flat middle and four free islands, and mountains show mostly along the coasts."
+    }
+  },
+  "flights": {
+    "small-4p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Snowy firs stand on snow, palms on brown and sandy ground, and leafy trees and green firs on grass. No patch is painted around any gold, iron, stone or berries, and the only animal seen looks like a goat."
+    },
+    "medium-6p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Trees stand on their own kind of ground, with some forests right on a border. Resources lie on wide areas of snow, grass or dry ground, and the animals seen look like horses and goats."
+    },
+    "medium-8p-1": {
+      "trees_match": true,
+      "resources_match": true,
+      "animals_match": true,
+      "note": "Trees fit the ground, with a few green firs at the line between grass and snow. No patches are painted around resources, and the small animals seen look like goats or a dark horse."
+    }
+  },
+  "rejected": {},
+  "known_problems": [
+    {
+      "title": "Few or no mountains inside the land.",
+      "text": "In 27 of the 75 matches the mountains are not clearly inside the land and often follow the coast: 4 tiny, 4 small, 2 medium, 2 large, 8 huge and 7 gigantic. It happens with 2, 3, 4, 6, 7 and 8 players."
+    },
+    {
+      "title": "Lands form a ring or surround a lake.",
+      "text": "In 17 of the 75 matches the lands stand in a ring or bend around a middle sea or lake: 2 small, 1 medium, 5 large, 5 huge and 4 gigantic. Of these, 13 are matches with 2 or 3 players and the other 4 have 4, 6, 7 or 8 players."
+    },
+    {
+      "title": "Lands look like round patches.",
+      "text": "Many lands are near circles of one climate, standing alone or touching edge to edge. This shows most on huge and gigantic maps."
+    },
+    {
+      "title": "Too few free islands or resources on them.",
+      "text": "This happens in 2 of the 75 matches: a tiny one with 4 players, where one of the joined lands shows no ore, and a large one with 8 players, where only three lands have no player."
+    },
+    {
+      "title": "Some coasts look straight and sharp.",
+      "text": "Close views of a medium match with 6 players show long straight coast edges and sharp corners."
+    },
+    {
+      "title": "Ground pattern repeats.",
+      "text": "In one gigantic match with 2 players, brown and green blotches repeat on the ground and stand out."
+    },
+    {
+      "title": "Ground shows through the main building.",
+      "text": "In one medium match with 8 players and one tiny match with 4 players, part of the main building's floor is missing and bare ground shows inside the doorway."
+    }
+  ]
+}

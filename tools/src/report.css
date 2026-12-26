@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#f3f5f4;--card:#fff;--ink:#18242b;--soft:#55656e;--line:#d3dbdb;--accent:#1f6a4a;--warn:#8a5a12}
+@media(prefers-color-scheme:dark){:root{--bg:#0f181e;--card:#17232b;--ink:#e6edef;--soft:#9fb0b8;--line:#2a3a44;--accent:#7cc79c;--warn:#e2b063}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Noto Sans",sans-serif}
+main{max-width:1120px;margin:auto;padding:40px 20px 80px}h1{font-size:2.3rem;line-height:1.15;margin:0 0 8px}h2{font-size:1.5rem;margin:56px 0 8px}h3{font-size:1.05rem;margin:26px 0 10px}p,li{max-width:70ch}
+.state{color:var(--warn);font-weight:650;margin:0 0 20px}.soft{color:var(--soft)}
+.g2,.g3{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:700px){.g2,.g3{grid-template-columns:1fr}}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+figure button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}img{display:block;width:100%;height:auto}button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+figcaption{padding:8px 12px;font-size:.9rem}figcaption span{display:block;color:var(--soft)}figcaption .bad{color:var(--warn);font-weight:650}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line)}th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.9rem;color:var(--soft)}.ok{color:var(--accent);font-weight:650}.wait{color:var(--warn);font-weight:650}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;list-style:none;font-size:.92rem}.key i{display:inline-block;width:14px;height:14px;border:1px solid #0006;border-radius:3px;margin-right:6px;vertical-align:-2px}
+dialog{border:0;padding:0;background:#0b1217;color:#fff;max-width:96vw;max-height:96vh;border-radius:8px}dialog::backdrop{background:#000c}dialog img{width:auto;min-width:min(90vw,900px);max-width:96vw;max-height:82vh;object-fit:contain;margin:auto}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px}.bar p{flex:1;margin:0}.bar button{font:inherit;color:#fff;background:#24343f;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}

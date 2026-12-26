@@ -1,31 +1,65 @@
 //////////////////////////////////////////////////////////////////////
 // Earth planet randomizer - resources and forests
-// The k... amounts come from the game's Continental size files.
+// Spec 003: every island has several resources, enough to be worth the trip.
+// Spec 011: the epr values come from the file of the map size, in Sizes.
 //////////////////////////////////////////////////////////////////////
 
-MaxResourceElevation		kMaxResourceElevation
-ResourceToEdgeDistance		kResourceToEdgeDistance
-ResourceToWaterDistance		kResourceToWaterDistance
+// each player: rings around the Capitol, so every base starts with the same.
+// They are wide because a player can start alone on a small island (spec 010)
+// and a narrow ring may be all water or mountain there.
+PlaceResourceInRing		(Gold,		7,	11)
+PlaceResourceInRing		(Iron,		7,	11)
+PlaceResourceInRing		(Stone,		7,	13)
+PlaceResourceInRing		(Berry,		6,	7)
+PlaceResourceInRing		(Berry,		6,	7)
 
-ResourcePerPlayer			(Animal,	kAnimalPerPlayer)
-ResourcePerPlayer			(Berry,		kBerryPerPlayer)
-ResourcePerPlayer			(Fish,		kFishPerPlayer)
-ResourcePerPlayer			(Gold,		kGoldPerPlayer)
-ResourcePerPlayer			(Steel,		kSteelPerPlayer)
-ResourcePerPlayer			(Stone,		kStonePerPlayer)
-ResourcePerPlayer			(Tree,		kTreePerPlayer)
+// the second mine of each metal
+#if			DEFINED(eprSecondMine)
+PlaceResourceInRing		(Gold,		11,	17)
+PlaceResourceInRing		(Iron,		11,	17)
+#endif
 
-ResourcePerNeutralLand		(Animal,	kAnimalPerNeutral)
-ResourcePerNeutralLand		(Berry,		kBerryPerNeutral)
-ResourcePerNeutralLand		(Fish,		kFishPerNeutral)
-ResourcePerNeutralLand		(Gold,		kGoldPerNeutral)
-ResourcePerNeutralLand		(Steel,		kSteelPerNeutral)
-ResourcePerNeutralLand		(Stone,		kStonePerNeutral)
-ResourcePerNeutralLand		(Tree,		kTreePerNeutral)
+ResourcePerPlayer		(Animal,	0)
+ResourcePerPlayer		(Berry,		0)
+ResourcePerPlayer		(Fish,		5)
+ResourcePerPlayer		(Gold,		0)
+ResourcePerPlayer		(Steel,		0)
+ResourcePerPlayer		(Stone,		0)
+ResourcePerPlayer		(Tree,		Between(2,3))
 
-ForestFreeRadius			kForestFreeRadius
-ForestsPerPlayer			kForestsPerPlayer
-ForestChaosLevel			kForestChaosLevel
-MaxClumpsPerForest			kMaxClumpsPerForest
+// material for one more base
+#if			DEFINED(eprBaseMaterial)
+PlaceResourceInRing		(Gold,		36,	44)
+PlaceResourceInRing		(Iron,		36,	44)
+PlaceResourceInRing		(Stone,		28,	34)
+PlaceResourceInRing		(Berry,		28,	34)
+#endif
+
+// islands and extra pieces
+ResourcePerNeutralLand	(Animal,	0)
+ResourcePerNeutralLand	(Berry,		eprBerry)
+ResourcePerNeutralLand	(Fish,		eprFish)
+ResourcePerNeutralLand	(Gold,		eprGold)
+ResourcePerNeutralLand	(Steel,		eprIron)
+ResourcePerNeutralLand	(Stone,		eprStone)
+ResourcePerNeutralLand	(Tree,		eprTree)
+
+// closest and farthest distance from the centre of a neutral land. Wide enough
+// for every type to find room, short enough to stay on that land.
+ResourcePlacementLimit	(Gold,		2,	24)
+ResourcePlacementLimit	(Steel,		2,	24)
+ResourcePlacementLimit	(Berry,		2,	24)
+ResourcePlacementLimit	(Stone,		2,	24)
+ResourcePlacementLimit	(Tree,		3,	5)
+
+ResourceSeperation			1
+MaxResourceElevation		6
+ResourceToEdgeDistance		1
+ResourceToWaterDistance		eprToWater
+
+ForestFreeRadius			5
+ForestsPerPlayer			2
+ForestChaosLevel			0.1
+MaxClumpsPerForest			2
 MaximumTreesPerClump		10000
 MaxTreeLoopCount			200

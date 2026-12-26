@@ -1,0 +1,65 @@
+//////////////////////////////////////////////////////////////////////
+// Earth planet randomizer - values for Tiny maps (spec 011)
+//////////////////////////////////////////////////////////////////////
+
+// land
+#define		(eprFlat,	0.76)	// flat part of each player's land; the rest is mountains
+#define		(eprHeight,	7)	// highest mountain
+#define		(eprTries,	300)	// how often the game looks for a free spot; too many and it hangs on "Creating World"
+
+// always one continent: there is no room for two
+#define		(eprExtra,	Between(1,3))	// extra pieces joined to the continent, each with its own climate
+#define		(eprExtraLand,	0.25)	// part of the land they take
+#define		(eprRingIn,	0.2)	// closest and farthest a player starts from the centre:
+#define		(eprRingOut,	0.34)	// close and uneven gives one continent
+
+// islands: how many, about one for every two players so that they fight for them
+// (spec 003). eprLand is the part of the map that is land, eprIslandLand the part
+// of that land the islands take. More islands add land, so the continent keeps its size.
+#if			Is2Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.286)
+#define		(eprIslandLand,	0.126)
+#elif		Is3Players
+#define		(eprIslands,	1)
+#define		(eprLand,	0.286)
+#define		(eprIslandLand,	0.126)
+#elif		Is4Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.322)
+#define		(eprIslandLand,	0.224)
+#elif		Is5Players
+#define		(eprIslands,	2)
+#define		(eprLand,	0.322)
+#define		(eprIslandLand,	0.224)
+#elif		Is6Players
+#define		(eprIslands,	3)
+#define		(eprLand,	0.358)
+#define		(eprIslandLand,	0.302)
+#elif		Is7Players
+#define		(eprIslands,	4)
+#define		(eprLand,	0.394)
+#define		(eprIslandLand,	0.365)
+#else
+#define		(eprIslands,	5)
+#define		(eprLand,	0.430)
+#define		(eprIslandLand,	0.419)
+#endif
+#define		(eprIslandFlat,	0.55)	// flat part; mines only fit on the rest
+#define		(eprIslandIn,	0.95)	// closest and farthest from the centre (1.0 is the edge)
+#define		(eprIslandOut,	1.0)
+
+// resources: how many the game TRIES to place on each island and extra piece.
+// Some find no room, so fewer appear. Gold goes first.
+#define		(eprGold,	3)
+#define		(eprIron,	5)
+#define		(eprStone,	2)
+#define		(eprBerry,	1)
+#define		(eprTree,	2)
+#define		(eprFish,	24)
+#define		(eprToWater,	0)	// mines stay this far from the water
+
+// around each Capitol
+#define		(eprHerdIn,	9)	// closest and farthest distance of the herds
+#define		(eprHerdOut,	10)
+// no second mine: there is no room

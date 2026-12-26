@@ -9,6 +9,8 @@ a donut instead of something solid. Reported on Tiny and Gigantic; reproduced on
 v1.0.0 places players on a ring far from the centre and places no land in the centre.
 
 ## Requirements
+From v2.0.0, requirement 1 is replaced by spec 010: a match can have one continent, two or more.
+
 1. With any number of players from 2 to 8, the players share one solid continent.
 2. The centre of the map is land, not a lake.
 3. The continent is still mostly surrounded by ocean, and small islands still exist.

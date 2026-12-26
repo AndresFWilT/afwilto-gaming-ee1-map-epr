@@ -7,29 +7,27 @@
 //////////////////////////////////////////////////////////////////////
 
 UseMapGenerator		"Default"
-
-// animals and trees use the game's temperate set
-#define		(kGrassMap, 1)
+MapCharacteristics	(PlanetsMap)
 
 #include "Common\Common Conditions"
-#include "Common\Tourney Common Initial Units"
-#include "Common\Common Forests"
+#include "Common\Tourney Common Initial Units"	// Capitol and citizens
 
-// base amounts of resources for each map size and number of players
+// each map size has its own values (spec 011)
 #if		IsTinyMap
-#include "Continental\Continental Tiny"
-#elif	IsSmallMap
-#include "Continental\Continental Small"
-#elif	IsMediumMap
-#include "Continental\Continental Medium"
-#elif	IsLargeMap
-#include "Continental\Continental Large"
-#elif	IsHugeMap
-#include "Continental\Continental Huge"
-#elif	IsGiganticMap
-#include "Continental\Continental Gigantic"
+#include "Earth planet randomizer\Sizes\Tiny"
+#elif		IsSmallMap
+#include "Earth planet randomizer\Sizes\Small"
+#elif		IsMediumMap
+#include "Earth planet randomizer\Sizes\Medium"
+#elif		IsLargeMap
+#include "Earth planet randomizer\Sizes\Large"
+#elif		IsHugeMap
+#include "Earth planet randomizer\Sizes\Huge"
+#elif		IsGiganticMap
+#include "Earth planet randomizer\Sizes\Gigantic"
 #endif
 
+#include "Earth planet randomizer\Animals"
 #include "Earth planet randomizer\Climate"
 #include "Earth planet randomizer\Land"
 #include "Earth planet randomizer\Resources"

@@ -1,0 +1,298 @@
+{
+  "groups": [
+    {
+      "id": "tiny-2p",
+      "size": "Tiny",
+      "players": 2,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "tiny-3p",
+      "size": "Tiny",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "tiny-4p",
+      "size": "Tiny",
+      "players": 4,
+      "priority": "Medium",
+      "matches": 1
+    },
+    {
+      "id": "small-4p",
+      "size": "Small",
+      "players": 4,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "small-2p",
+      "size": "Small",
+      "players": 2,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "small-3p",
+      "size": "Small",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "medium-6p",
+      "size": "Medium",
+      "players": 6,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "medium-7p",
+      "size": "Medium",
+      "players": 7,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "medium-8p",
+      "size": "Medium",
+      "players": 8,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "medium-2p",
+      "size": "Medium",
+      "players": 2,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "medium-3p",
+      "size": "Medium",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "medium-4p",
+      "size": "Medium",
+      "players": 4,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "medium-5p",
+      "size": "Medium",
+      "players": 5,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-8p",
+      "size": "Large",
+      "players": 8,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "large-2p",
+      "size": "Large",
+      "players": 2,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-3p",
+      "size": "Large",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-4p",
+      "size": "Large",
+      "players": 4,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-5p",
+      "size": "Large",
+      "players": 5,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-6p",
+      "size": "Large",
+      "players": 6,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "large-7p",
+      "size": "Large",
+      "players": 7,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-8p",
+      "size": "Huge",
+      "players": 8,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "huge-2p",
+      "size": "Huge",
+      "players": 2,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-3p",
+      "size": "Huge",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-4p",
+      "size": "Huge",
+      "players": 4,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-5p",
+      "size": "Huge",
+      "players": 5,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-6p",
+      "size": "Huge",
+      "players": 6,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "huge-7p",
+      "size": "Huge",
+      "players": 7,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-8p",
+      "size": "Gigantic",
+      "players": 8,
+      "priority": "Critical",
+      "matches": 3
+    },
+    {
+      "id": "gigantic-2p",
+      "size": "Gigantic",
+      "players": 2,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-3p",
+      "size": "Gigantic",
+      "players": 3,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-4p",
+      "size": "Gigantic",
+      "players": 4,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-5p",
+      "size": "Gigantic",
+      "players": 5,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-6p",
+      "size": "Gigantic",
+      "players": 6,
+      "priority": "High",
+      "matches": 2
+    },
+    {
+      "id": "gigantic-7p",
+      "size": "Gigantic",
+      "players": 7,
+      "priority": "High",
+      "matches": 2
+    }
+  ],
+  "checks": {
+    "no_ring": "No ring of small lands around a lake",
+    "several_biomes": "Snow, grassland and dry land all appear, also inside one land",
+    "inland_mountains": "There are mountains inside the land, not only on the coast",
+    "islands_to_fight": "There are loose or joined islands with resources, as in the table of spec 003",
+    "bases_open": "Every player has flat ground and a way out by land, or all the resources on their own island"
+  },
+  "measure": true,
+  "required": {
+    "Critical": [
+      "no_ring",
+      "several_biomes",
+      "inland_mountains",
+      "islands_to_fight",
+      "bases_open"
+    ],
+    "High": [
+      "no_ring",
+      "islands_to_fight",
+      "bases_open"
+    ],
+    "Medium": [
+      "no_ring",
+      "bases_open"
+    ]
+  },
+  "flights": {
+    "small-4p": [
+      160,
+      300,
+      440
+    ],
+    "medium-6p": [
+      180,
+      310,
+      440
+    ],
+    "medium-8p": [
+      180,
+      310,
+      440
+    ]
+  },
+  "flight_checks": {
+    "trees_match": "Every tree belongs to the climate it stands on",
+    "resources_match": "No resource has another climate's ground around it",
+    "animals_match": "Every land animal is one the game uses in that climate"
+  },
+  "before": [
+    {
+      "file": "v1.1.0-medium-8p.webp",
+      "label": "v1.1.0, Medium, 8 players",
+      "now": "medium-8p-1"
+    }
+  ],
+  "rejected": []
+}

@@ -11,23 +11,28 @@ Status: Implemented | Applies to every version from v1.1.0
 ## Phases
 | Phase | Who | What happens | Ends when |
 |---|---|---|---|
-| 1. Review | Owner | Reads the HTML report | The owner approves the results |
+| 1. Review | Owner | Reads a small report: about 25 matches over all the sizes and one camera flight. It takes a few minutes to make | The owner approves the results |
 | 2. Play test | Owner | The version is installed in the owner's game and played in other matches | The owner says the version is approved |
-| 3. Release | Implementer | Publishes the version, see below | The version is on GitHub |
+| 3. Release | Implementer | Makes the full report with every match of the plan (about 30 minutes) and publishes the version, see below | The version is on GitHub |
 
-If something fails in phase 1 or 2, it is fixed, the report is made again and phase 1 starts over.
+The full set of pictures is only made for the release (owner, 2026-12-26). The small report is not published.
+
+If something fails in phase 1 or 2, it is fixed, the small report is made again and phase 1 starts over.
+If the full report shows a problem that the small one did not, the release stops and the owner is told.
 
 ## Release steps (only after "version approved")
 1. Changelog: replace "Release candidate" with the release date and check that it lists every change.
 2. README: show the version as released.
 3. Specs: mark the finished ones as Implemented.
-4. Run `tools/report.py build` and `check`, so the report shows the version as released.
-5. Commit, create the tag `vX.Y.Z` and push both to GitHub.
+4. Run `epr capture` (the tool in `tools`), `build` and `check`: the full report, which shows the version as released.
+5. A Sonnet without context reads the report and corrects its texts (spec 008); build and check again.
+   What it sees differently from the specs is told to the owner.
+6. Commit, create the tag `vX.Y.Z` and push both to GitHub.
 
 ## Rules
 - Nothing is pushed, tagged or called released before phase 2 is approved.
 - The report is one single file in `DOCS/releases/`, with its images inside, so it opens in any browser.
-- The report shows every test match of the final files, and states known problems.
+- The full report shows every test match of the final files, and states known problems.
 
 ## Automation
 Accepted by the owner. It runs on GitHub, and only when the code is pushed.

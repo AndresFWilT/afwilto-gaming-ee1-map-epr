@@ -5,15 +5,21 @@ Status: Implemented | Applies to every version from v1.1.0
 1. The report, the screenshots and the rest of the process are deterministic: a tool makes them, not an AI
    model by hand.
 2. The texts and the analysis are written by an AI model, and that model is Sonnet, not Opus.
+3. A second Sonnet without any context reads the report and corrects the descriptions to what it sees, to find out
+   whether the map is what it was meant to be (2026-12-26).
 
 ## Who does what
 | Step | Done by | Output in `DOCS/releases/data/<version>/` |
 |---|---|---|
 | Which matches to play and what to check | Defined in advance | `plan.json` |
-| Play, take the pictures, name them | Tool: `tools/report.py capture` | `captures.json` and the pictures |
+| Play, take the pictures, name them | Tool: `epr capture` | `captures.json` and the pictures |
+| Fly the camera over some matches, always the same route (from v2.0.0) | Tool, with the route in `plan.json` | the flight pictures |
+| Count the ore on each island and on the continent (from v2.0.0) | Tool, on the minimap picture | `captures.json` |
 | Look at every picture, judge it, write the texts | Sonnet | `analysis.json` |
-| Count the results and build the pages | Tool: `tools/report.py build` | the HTML report and the screenshots page |
-| Prove that nothing was changed by hand | Tool: `tools/report.py check` | pass or fail |
+| Read the finished report without knowing the specs or the history, and correct its texts (from v2.0.0) | Another Sonnet, which gets only the report and its pictures. It cannot change verdicts or counts | `analysis.json` |
+| Count the results and build the pages | Tool: `epr build` | the HTML report and the screenshots page |
+| Build the small report of phase 1 (from v2.0.0) | Tool: `epr preview`, with texts by Sonnet | nothing: it is not published |
+| Prove that nothing was changed by hand | Tool: `epr check` | pass or fail |
 
 ## Rules
 - The same input files always give exactly the same report, byte by byte.
