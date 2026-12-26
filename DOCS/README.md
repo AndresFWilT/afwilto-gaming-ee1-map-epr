@@ -15,7 +15,7 @@ A requirement that is not in an approved spec is not built. Ideas from the imple
 |---|---|---|---|
 | [000](000-map-vision.md) | Map vision | - | Draft |
 | [001](001-solid-continent.md) | Solid continent with many players (fix) | v1.1.0 | Implemented |
-| [002](002-trees-by-climate.md) | Trees that match their climate | v2.0.0 | Draft |
+| [002](002-trees-by-climate.md) | Trees and resources that match their climate | v2.0.0 | Draft |
 | [003](003-rich-islands.md) | Islands worth fighting for | v2.0.0 | Draft |
 | [004](004-mountains.md) | Mountains | v2.0.0 | Draft |
 | [005](005-rivers.md) | Rivers | Not scheduled | Draft |

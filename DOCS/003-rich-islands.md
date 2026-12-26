@@ -12,6 +12,10 @@ Islands often have no resources, so there is no reason to explore them.
 ## Decision
 - The mix changes per island, but each island has several resource types, enough to make the trip worthwhile.
 
+## Approach to try
+Make every neutral land an island, apart from the coast. The game sets resources for neutral lands separately from
+players, so raising that amount would make only the islands richer.
+
 ## Risk
 The game sets resources for "neutral land" in general. It is not yet known whether islands can be given
 more than neutral land inside the continent.
