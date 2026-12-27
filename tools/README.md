@@ -11,4 +11,5 @@ target/x86_64-unknown-linux-musl/release/epr
 ```
 
 Without a command it lists all of them. What each one does and why: [DOCS/008](../DOCS/008-report-tool.md)
-and [DOCS/012](../DOCS/012-tools-in-rust.md). `capture` also needs a test copy of the game, which is not here.
+and [DOCS/012](../DOCS/012-tools-in-rust.md). `capture` also needs a test copy of the game and the tools that drive it (`ee1`), which are not here. Building the
+reports (`build`, `check`) needs neither.

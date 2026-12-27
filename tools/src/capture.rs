@@ -1,6 +1,6 @@
 //! Plays every match of plan.json in the test copies of the game and saves the pictures (spec 008).
 //! Needs the test sandbox, which is not in this repository: EE1_SANDBOX, by default ../sandbox next to it.
-use crate::{game, json::Json, land::{pieces, pixels, ORES}, root, run, version::{files, hash, ids, map_hashes, Version}, Res, MAP};
+use crate::{json::Json, land::{pieces, pixels, ORES}, root, run, version::{files, hash, ids, map_hashes, Version}, Res, MAP};
 use std::{collections::{HashMap, VecDeque}, fs, path::{Path, PathBuf}, process::{Command, Stdio}, sync::Mutex, thread};
 
 const SIZES: [&str; 6] = ["Tiny", "Small", "Medium", "Large", "Huge", "Gigantic"];
@@ -61,7 +61,7 @@ fn flight(m: &Match, slot: &str, sandbox: &Path, shots: &Path) -> Res<()> {
     let folder = sandbox.join(slot);
     let views = || files(&folder, ".jpg").into_iter().filter(|p| p.file_name().is_some_and(|n| n.to_string_lossy().starts_with("flight-")));
     for p in views() { let _ = fs::remove_file(p); }
-    game::sweep(sandbox, slot, &folder.join("flight"), &m.route)?;
+    sweep(sandbox, slot, &folder.join("flight"), &m.route)?;
     for p in views() {
         let name = p.file_stem().unwrap_or_default().to_string_lossy().into_owned();
         let n: Vec<usize> = name.split('-').skip(1).filter_map(|x| x.parse().ok()).collect();
@@ -69,6 +69,17 @@ fn flight(m: &Match, slot: &str, sandbox: &Path, shots: &Path) -> Res<()> {
         picture(&p, &shots.join(format!("flight/{}-{x:03}-{y:03}.webp", m.tag)), &["-vf", "scale=960:-2", "-quality", "75"])?;
     }
     Ok(())
+}
+
+/// The camera flight is done by the tools that any map uses (`ee1`), which are not in this repository.
+fn tool(sandbox: &Path) -> Res<PathBuf> {
+    let tool = std::env::var_os("EE1_TOOL").map_or_else(|| sandbox.join("../tools/target/x86_64-unknown-linux-musl/release/ee1"), PathBuf::from);
+    if tool.is_file() { Ok(tool) } else { Err(format!("the camera tool is not built: {}", tool.display())) }
+}
+
+fn sweep(sandbox: &Path, slot: &str, out: &Path, columns: &[i64]) -> Res<()> {
+    let ok = Command::new(tool(sandbox)?).args(["sweep", slot]).arg(out).args(columns.iter().map(i64::to_string)).env("EE1_SANDBOX", sandbox).status();
+    if ok.is_ok_and(|s| s.success()) { Ok(()) } else { Err(format!("the camera flight failed in {slot}")) }
 }
 
 /// The test copies of the game.
@@ -79,6 +90,7 @@ pub fn sandbox() -> Res<PathBuf> {
 
 pub fn all(ver: &Version) -> Res<()> {
     let sandbox = sandbox()?;
+    tool(&sandbox)?;
     let slots: Vec<&str> = SLOTS.into_iter().filter(|s| sandbox.join(s).is_dir()).collect();
     let mut todo = VecDeque::new();
     for g in ver.groups() {

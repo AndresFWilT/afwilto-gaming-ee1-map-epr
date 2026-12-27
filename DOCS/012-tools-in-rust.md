@@ -27,3 +27,11 @@ Status: Implemented | Type: tools | Target: v2.0.0, before the release
 ## Added on 2026-12-26
 The measures on minimaps written in Python during v2.1.0 are now commands of the same program: `sea`, `around` and
 `lone`. Their results are the same as the Python ones on the 150 minimaps of v2.0.0 and v2.1.0.
+
+## Tools for any map, moved out (2026-12-26)
+Owner's definition: not every map lives here, so the tools that any map can use move to a private repository, and
+the ones that only test this map stay.
+- Moved: `click`, `sweep`, `land`, `sea`, `around`, `lone`, now a program called `ee1`.
+- Stay: `capture`, `build`, `check`, `preview`, `table`. `capture` calls `ee1` for the camera flights.
+- This repository still builds and runs `build` and `check` without the private one. It keeps its own short copy of
+  the minimap reading (`land.rs`).

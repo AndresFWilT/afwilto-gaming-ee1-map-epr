@@ -1,6 +1,8 @@
 # 008 - Report tool
 Status: Implemented | Applies to every version from v1.1.0
 
+Since 2026-12-26 the camera flights of `capture` are done by a tool outside this repository (spec 012).
+
 ## Owner's definition
 1. The report, the screenshots and the rest of the process are deterministic: a tool makes them, not an AI
    model by hand.
