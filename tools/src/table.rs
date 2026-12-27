@@ -8,7 +8,7 @@ const PLAYERS: [[u8; 3]; 7] = [[0, 0, 255], [153, 0, 0], [136, 0, 136], [153, 85
 const ISLANDS: [(usize, usize); 7] = [(1, 1), (1, 2), (2, 2), (2, 3), (3, 3), (3, 4), (4, 5)];
 const SMALLEST: usize = 120;
 
-pub struct Land { pub size: usize, pub players: usize, pub ores: usize }
+pub struct Land { pub size: usize, pub players: usize, pub ores: usize, pub at: Vec<usize> }
 
 /// The pixels at most `r` away, inside the map.
 fn near(i: usize, r: usize) -> impl Iterator<Item = usize> {
@@ -42,7 +42,7 @@ pub fn lands(px: &[[u8; 3]]) -> Vec<Land> {
     let on: Vec<bool> = px.iter().map(|c| is_land(c) || PLAYERS.contains(c)).collect();
     let mut l: Vec<Land> = groups(&solid(&on)).iter().filter(|m| m.len() >= SMALLEST).map(|m| {
         let count = |c: &[u8; 3]| m.iter().filter(|&&i| px[i] == *c).count();
-        Land { size: m.len(), players: PLAYERS.iter().filter(|c| count(c) >= 3).count(), ores: ORES.iter().filter(|(_, c)| count(c) > 0).count() }
+        Land { size: m.len(), players: PLAYERS.iter().filter(|c| count(c) >= 3).count(), ores: ORES.iter().filter(|(_, c)| count(c) > 0).count(), at: m.clone() }
     }).collect();
     l.sort_by_key(|x| std::cmp::Reverse((x.size, x.players, x.ores)));
     l

@@ -4,6 +4,7 @@ mod codec;
 mod game;
 mod json;
 mod land;
+mod measure;
 mod pages;
 mod preview;
 mod table;
@@ -20,6 +21,9 @@ epr check v1.1.0          fail if anything differs from what 'build' makes
 epr preview FOLDER OUT    small report of phase 1, from a folder with minimaps, counts.json and texts.json
 epr land PICTURE ...      count land and ore on minimaps
 epr table PICTURE ...     check minimaps against the island table (spec 003)
+epr sea PICTURE ...       percent of the water a ship reaches, and cut-off seas
+epr around PICTURE ...    map sides that the land reaches, so a ship cannot go around
+epr lone PICTURE ...      lands with players that miss gold, iron, stone or trees
 epr click SLOT X Y ...    click points of the menus in a test copy of the game
 epr sweep SLOT OUT X ...  fly the camera over a running match, one pass for each X";
 
@@ -59,6 +63,9 @@ fn command(args: &[&str]) -> Res<()> {
             println!("{p}: {}", l.join(" | "));
         },
         ["table", pictures @ ..] if !pictures.is_empty() => for p in pictures { println!("{}", table::line(Path::new(p))?) },
+        ["sea", pictures @ ..] if !pictures.is_empty() => for p in pictures { println!("{}", measure::sea_line(Path::new(p))?) },
+        ["around", pictures @ ..] if !pictures.is_empty() => for p in pictures { println!("{}", measure::around_line(Path::new(p))?) },
+        ["lone", pictures @ ..] if !pictures.is_empty() => for p in pictures { println!("{}", measure::lone_lines(Path::new(p))?) },
         ["click", slot, points @ ..] if !points.is_empty() && points.len() % 2 == 0 => {
             let n = numbers(points)?;
             game::click(&capture::sandbox()?, slot, &n.chunks(2).map(|p| (p[0] as i32, p[1] as i32)).collect::<Vec<_>>())?

@@ -23,3 +23,7 @@ Status: Implemented | Type: tools | Target: v2.0.0, before the release
 - [x] It counts the same land, islands and ore as the Python version on the same pictures.
 - [x] No Python is left in the repository.
 - [x] The ZIPs that GitHub makes have only the map, the README and the changelog.
+
+## Added on 2026-12-26
+The measures on minimaps written in Python during v2.1.0 are now commands of the same program: `sea`, `around` and
+`lone`. Their results are the same as the Python ones on the 150 minimaps of v2.0.0 and v2.1.0.
